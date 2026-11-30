@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T10:04:13.079Z",
+ "updatedAt": "2026-11-30T11:19:15.594Z",
  "layers": [
   {
    "id": "compute",
@@ -55,57 +55,57 @@
   }
  ],
  "usageTop": {
-  "asOf": "2026-11-29T10:04:12.541Z",
-  "week": "2026-11-16",
+  "asOf": "2026-11-30T11:19:14.575Z",
+  "week": "2026-11-23",
   "rows": [
    {
-    "slug": "tencent/hy4-flash",
-    "tokens": 109512250405162,
+    "slug": "deepseek/deepseek-v4.1-flash",
+    "tokens": 113488481337475,
     "segment": "china"
    },
    {
-    "slug": "deepseek/deepseek-v4.1-flash",
-    "tokens": 80393983394119,
+    "slug": "tencent/hy4-flash",
+    "tokens": 31298051066358,
     "segment": "china"
    },
    {
     "slug": "z-ai/glm-5.3-flash",
-    "tokens": 12230807138540,
+    "tokens": 11978154079775,
     "segment": "china"
    },
    {
     "slug": "openai/gpt-6-luna",
-    "tokens": 8308291317044,
+    "tokens": 7385993206792,
     "segment": "frontier"
    },
    {
     "slug": "anthropic/claude-opus-5.5",
-    "tokens": 6965800814097,
+    "tokens": 6554319243263,
     "segment": "frontier"
    },
    {
-    "slug": "tencent/hy4",
-    "tokens": 6315991957612,
-    "segment": "china"
-   },
-   {
-    "slug": "deepseek/deepseek-v4-flash",
-    "tokens": 4485884851782,
-    "segment": "china"
-   },
-   {
     "slug": "minimax/minimax-m3.1-flash",
-    "tokens": 4294465436527,
+    "tokens": 4758799548685,
     "segment": "china"
    },
    {
     "slug": "moonshotai/kimi-k3.1-pro",
-    "tokens": 4066510055787,
+    "tokens": 4711866177005,
+    "segment": "china"
+   },
+   {
+    "slug": "deepseek/deepseek-v4-flash",
+    "tokens": 4617672794755,
+    "segment": "china"
+   },
+   {
+    "slug": "z-ai/glm-5.3",
+    "tokens": 4369650476139,
     "segment": "china"
    },
    {
     "slug": "nvidia/nemotron-3-ultra-550b-a55b",
-    "tokens": 3925205838529,
+    "tokens": 4328627370312,
     "segment": "open"
    }
   ]
@@ -2516,6 +2516,10 @@
     {
      "date": "2026-11-16",
      "value": 314875955922339
+    },
+    {
+     "date": "2026-11-23",
+     "value": 260773462199621
     }
    ]
   },
@@ -2733,6 +2737,10 @@
     {
      "date": "2026-11-16",
      "value": 47362719709269
+    },
+    {
+     "date": "2026-11-23",
+     "value": 48457484519473
     }
    ]
   },
@@ -2950,6 +2958,10 @@
     {
      "date": "2026-11-16",
      "value": 242933165042290
+    },
+    {
+     "date": "2026-11-23",
+     "value": 188907035316855
     }
    ]
   },
@@ -3167,6 +3179,10 @@
     {
      "date": "2026-11-16",
      "value": 5715529897884
+    },
+    {
+     "date": "2026-11-23",
+     "value": 6246785092329
     }
    ]
   },
@@ -3384,6 +3400,10 @@
     {
      "date": "2026-11-16",
      "value": 2909521497399
+    },
+    {
+     "date": "2026-11-23",
+     "value": 2559420318552
     }
    ]
   },
@@ -3600,6 +3620,10 @@
     },
     {
      "date": "2026-11-16",
+     "value": 0
+    },
+    {
+     "date": "2026-11-23",
      "value": 0
     }
    ]
@@ -5134,6 +5158,10 @@
     {
      "date": "2026-11-29",
      "value": 2.15
+    },
+    {
+     "date": "2026-11-30",
+     "value": 2.15
     }
    ]
   },
@@ -6666,6 +6694,10 @@
     },
     {
      "date": "2026-11-29",
+     "value": 1
+    },
+    {
+     "date": "2026-11-30",
      "value": 1
     }
    ]
@@ -8212,6 +8244,10 @@
     {
      "date": "2026-11-29",
      "value": 0.9437
+    },
+    {
+     "date": "2026-11-30",
+     "value": 0.9437
     }
    ]
   },
@@ -9744,6 +9780,10 @@
     },
     {
      "date": "2026-11-29",
+     "value": 1.25
+    },
+    {
+     "date": "2026-11-30",
      "value": 1.25
     }
    ]
