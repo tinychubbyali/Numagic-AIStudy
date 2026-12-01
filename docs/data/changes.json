@@ -1,5 +1,95 @@
 [
  {
+  "date": "2026-12-01",
+  "id": "gemini/gemini-2.5-pro",
+  "type": "changed",
+  "before": {
+   "input": 1.25,
+   "output": 10,
+   "cacheRead": 0.125
+  },
+  "after": {
+   "input": 0.75,
+   "output": 3.75,
+   "cacheRead": 0.075
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "id": "openai/gpt-5.6",
+  "type": "changed",
+  "before": {
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.4
+  },
+  "after": {
+   "input": 5,
+   "output": 30,
+   "cacheRead": 0.5
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "id": "openai/gpt-5.6-sol",
+  "type": "changed",
+  "before": {
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.4
+  },
+  "after": {
+   "input": 5,
+   "output": 30,
+   "cacheRead": 0.5
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "id": "openai/daybreak-blue-latest",
+  "type": "changed",
+  "before": {
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.4
+  },
+  "after": {
+   "input": 5,
+   "output": 30,
+   "cacheRead": 0.5
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "id": "gemini/gemini-4-argon",
+  "type": "changed",
+  "before": {
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1
+  },
+  "after": {
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.2
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "id": "gemini/gemini-4-carbon",
+  "type": "changed",
+  "before": {
+   "input": 2,
+   "output": 10,
+   "cacheRead": 0.1
+  },
+  "after": {
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.2
+  }
+ },
+ {
   "date": "2026-11-25",
   "id": "xai/grok-4.7-latest",
   "type": "added",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T11:19:15.772Z",
+ "updatedAt": "2026-12-01T18:55:53.678Z",
  "weeks": [
   "2025-11-10",
   "2025-11-17",
@@ -124,7 +124,7 @@
     95.94,
     95.59,
     95.59,
-    95.59
+    96.61
    ],
    "median": [
     1.15,
@@ -240,7 +240,7 @@
     0,
     -0.37,
     0,
-    0
+    1.07
    ],
    "count": [
     78,
@@ -2673,6 +2673,141 @@
   }
  ],
  "events": [
+  {
+   "key": "gemini/gemini-2.5-pro@2026-12-01",
+   "kind": "text",
+   "id": "gemini/gemini-2.5-pro",
+   "date": "2026-12-01",
+   "week": "2026-11-30",
+   "name": "gemini-2.5-pro",
+   "vendor": "gemini",
+   "group": "frontier",
+   "before": {
+    "input": 1.25,
+    "output": 10,
+    "cacheRead": 0.125
+   },
+   "after": {
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.075
+   },
+   "pct": -56.4,
+   "flags": [],
+   "status": "pending",
+   "announced": null,
+   "link": "https://ai.google.dev/gemini-api/docs/pricing",
+   "backfill": false,
+   "excluded": false
+  },
+  {
+   "key": "openai/gpt-5.6@2026-12-01",
+   "kind": "text",
+   "id": "openai/gpt-5.6",
+   "date": "2026-12-01",
+   "week": "2026-11-30",
+   "name": "gpt-5.6",
+   "vendor": "openai",
+   "group": "frontier",
+   "before": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.4
+   },
+   "after": {
+    "input": 5,
+    "output": 30,
+    "cacheRead": 0.5
+   },
+   "pct": 40.6,
+   "flags": [],
+   "status": "pending",
+   "announced": null,
+   "link": null,
+   "backfill": false,
+   "excluded": false
+  },
+  {
+   "key": "openai/gpt-5.6-sol@2026-12-01",
+   "kind": "text",
+   "id": "openai/gpt-5.6-sol",
+   "date": "2026-12-01",
+   "week": "2026-11-30",
+   "name": "gpt-5.6-sol",
+   "vendor": "openai",
+   "group": "frontier",
+   "before": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.4
+   },
+   "after": {
+    "input": 5,
+    "output": 30,
+    "cacheRead": 0.5
+   },
+   "pct": 40.6,
+   "flags": [],
+   "status": "pending",
+   "announced": null,
+   "link": "https://developers.openai.com/api/docs/pricing",
+   "backfill": false,
+   "excluded": false
+  },
+  {
+   "key": "gemini/gemini-4-argon@2026-12-01",
+   "kind": "text",
+   "id": "gemini/gemini-4-argon",
+   "date": "2026-12-01",
+   "week": "2026-11-30",
+   "name": "gemini-4-argon",
+   "vendor": "gemini",
+   "group": "frontier",
+   "before": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1
+   },
+   "after": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2
+   },
+   "pct": 100,
+   "flags": [],
+   "status": "pending",
+   "announced": null,
+   "link": "https://ai.google.dev/gemini-api/docs/pricing",
+   "backfill": false,
+   "excluded": false
+  },
+  {
+   "key": "gemini/gemini-4-carbon@2026-12-01",
+   "kind": "text",
+   "id": "gemini/gemini-4-carbon",
+   "date": "2026-12-01",
+   "week": "2026-11-30",
+   "name": "gemini-4-carbon",
+   "vendor": "gemini",
+   "group": "frontier",
+   "before": {
+    "input": 2,
+    "output": 10,
+    "cacheRead": 0.1
+   },
+   "after": {
+    "input": 4,
+    "output": 20,
+    "cacheRead": 0.2
+   },
+   "pct": 100,
+   "flags": [],
+   "status": "pending",
+   "announced": null,
+   "link": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
+   "backfill": false,
+   "excluded": false
+  },
   {
    "key": "openai/gpt-6-rosalind@2026-11-19",
    "kind": "text",

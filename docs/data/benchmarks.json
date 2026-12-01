@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28T12:00:34.359Z",
+ "asOf": "2026-12-01T12:00:28.352Z",
  "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
  "sourceUrl": "https://artificialanalysis.ai",
  "models": {
@@ -183,6 +183,16 @@
     "legal": 49.6
    }
   },
+  "step-5-preview": {
+   "name": "Step 5",
+   "slug": "stepfun/step-5-preview-20261008",
+   "scores": {
+    "intelligence": 40.4,
+    "engineering": 47.8,
+    "finance_and_accounting": 51.8,
+    "legal": 46.9
+   }
+  },
   "muse-spark-1-3": {
    "name": "Muse Spark 1.3 (Max)",
    "slug": "meta/muse-spark-1.3-20260902",
@@ -333,16 +343,6 @@
     "legal": 33
    }
   },
-  "step-5-preview": {
-   "name": "Step 5 Preview",
-   "slug": "stepfun/step-5-preview-20261008",
-   "scores": {
-    "intelligence": 28.5,
-    "engineering": 37,
-    "finance_and_accounting": 40.5,
-    "legal": 38.6
-   }
-  },
   "qwen3-8-flash": {
    "name": "Qwen3.8-Flash-Next",
    "slug": "qwen/qwen3.8-flash-20260826",
@@ -413,6 +413,16 @@
     "legal": 27.7
    }
   },
+  "ling-3-2-air": {
+   "name": "Ling-3.2-air",
+   "slug": "inclusionai/ling-3.2-air-20261125",
+   "scores": {
+    "intelligence": 23.4,
+    "engineering": 28.8,
+    "finance_and_accounting": 36.8,
+    "legal": 29.4
+   }
+  },
   "deepseek-v4-pro": {
    "name": "DeepSeek V4 Pro 0813 (Max)",
    "slug": "deepseek/deepseek-v4-pro-20260813",
@@ -423,16 +433,6 @@
     "legal": 27.5
    }
   },
-  "inkling-2-mini": {
-   "name": "Inkling 2 Mini",
-   "slug": "thinkingmachines/inkling-2-mini-20261120",
-   "scores": {
-    "intelligence": 20.1,
-    "engineering": 27.6,
-    "finance_and_accounting": 35.3,
-    "legal": 31
-   }
-  },
   "qwen3-8-27b": {
    "name": "Qwen3.8 27B (Xhigh)",
    "slug": "qwen/qwen3.8-27b-20260814",
@@ -441,6 +441,16 @@
     "engineering": 28.1,
     "finance_and_accounting": 35.5,
     "legal": 33.2
+   }
+  },
+  "inkling-2-mini": {
+   "name": "Inkling 2 Mini",
+   "slug": "thinkingmachines/inkling-2-mini-20261120",
+   "scores": {
+    "intelligence": 20.1,
+    "engineering": 27.6,
+    "finance_and_accounting": 35.3,
+    "legal": 31
    }
   },
   "minimax-m3": {
@@ -531,6 +541,16 @@
     "engineering": 21.2,
     "finance_and_accounting": 23.3,
     "legal": 23.9
+   }
+  },
+  "midm-k-3-0-pro": {
+   "name": "Mi:dm K 3.0 Pro",
+   "slug": "kt/midm-k-3.0-pro",
+   "scores": {
+    "intelligence": 10.6,
+    "engineering": 21,
+    "finance_and_accounting": 22.8,
+    "legal": 21.6
    }
   },
   "claude-4-5-haiku": {

@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-11-30T11:18:47.580Z",
+ "updatedAt": "2026-12-01T18:55:23.568Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.29066,
-   "CNY": 6.663913
+   "SGD": 1.291075,
+   "CNY": 6.667649
   }
  },
  "models": {
@@ -1112,7 +1112,7 @@
    "input": 0.3,
    "output": 2.5,
    "cacheRead": 0.03,
-   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
    "firstSeen": "2025-11-15",
    "history": [
     {
@@ -1261,9 +1261,9 @@
   "gemini/gemini-2.5-pro": {
    "provider": "gemini",
    "model": "gemini-2.5-pro",
-   "input": 1.25,
-   "output": 10,
-   "cacheRead": 0.125,
+   "input": 0.75,
+   "output": 3.75,
+   "cacheRead": 0.075,
    "source": "https://ai.google.dev/gemini-api/docs/pricing",
    "firstSeen": "2025-11-15",
    "history": [
@@ -1278,6 +1278,12 @@
      "input": 1.25,
      "output": 10,
      "cacheRead": 0.125
+    },
+    {
+     "date": "2026-12-01",
+     "input": 0.75,
+     "output": 3.75,
+     "cacheRead": 0.075
     }
    ],
    "specs": {
@@ -2481,9 +2487,9 @@
   "openai/gpt-5.6": {
    "provider": "openai",
    "model": "gpt-5.6",
-   "input": 4,
-   "output": 20,
-   "cacheRead": 0.4,
+   "input": 5,
+   "output": 30,
+   "cacheRead": 0.5,
    "source": null,
    "firstSeen": "2026-07-11",
    "history": [
@@ -2498,6 +2504,12 @@
      "input": 4,
      "output": 20,
      "cacheRead": 0.4
+    },
+    {
+     "date": "2026-12-01",
+     "input": 5,
+     "output": 30,
+     "cacheRead": 0.5
     }
    ],
    "specs": {
@@ -2516,9 +2528,9 @@
   "openai/gpt-5.6-sol": {
    "provider": "openai",
    "model": "gpt-5.6-sol",
-   "input": 4,
-   "output": 20,
-   "cacheRead": 0.4,
+   "input": 5,
+   "output": 30,
+   "cacheRead": 0.5,
    "source": "https://developers.openai.com/api/docs/pricing",
    "firstSeen": "2026-07-11",
    "history": [
@@ -2533,6 +2545,12 @@
      "input": 4,
      "output": 20,
      "cacheRead": 0.4
+    },
+    {
+     "date": "2026-12-01",
+     "input": 5,
+     "output": 30,
+     "cacheRead": 0.5
     }
    ],
    "specs": {
@@ -2682,9 +2700,9 @@
   "openai/daybreak-blue-latest": {
    "provider": "openai",
    "model": "daybreak-blue-latest",
-   "input": 4,
-   "output": 20,
-   "cacheRead": 0.4,
+   "input": 5,
+   "output": 30,
+   "cacheRead": 0.5,
    "source": "https://developers.openai.com/api/docs/models/gpt-daybreak-blue-latest",
    "firstSeen": "2026-08-22",
    "history": [
@@ -2693,6 +2711,12 @@
      "input": 4,
      "output": 20,
      "cacheRead": 0.4
+    },
+    {
+     "date": "2026-12-01",
+     "input": 5,
+     "output": 30,
+     "cacheRead": 0.5
     }
    ],
    "specs": {
@@ -3089,7 +3113,7 @@
      "reasoning",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-03-31"
    }
   },
   "mistral/devstral-latest": {
@@ -3121,7 +3145,7 @@
      "reasoning",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-07-31"
    }
   },
   "mistral/devstral-medium-latest": {
@@ -3153,7 +3177,7 @@
      "reasoning",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-07-31"
    }
   },
   "mistral/ministral-14b-latest": {
@@ -3439,7 +3463,7 @@
      "reasoning",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-31"
    }
   },
   "mistral/magistral-medium-latest": {
@@ -3472,7 +3496,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-07-31"
    }
   },
   "mistral/magistral-small-latest": {
@@ -3505,7 +3529,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-07-31"
    }
   },
   "mistral/mistral-large-4": {
@@ -3732,7 +3756,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2027-04-30"
    }
   },
   "mistral/mistral-medium-3-5": {
@@ -3932,7 +3956,7 @@
     "context": 128000,
     "maxOutput": 128000,
     "caps": [],
-    "deprecation": null
+    "deprecation": "2026-07-31"
    }
   },
   "mistral/pixtral-large-latest": {
@@ -3964,7 +3988,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-05-31"
    }
   },
   "moonshot/kimi-k2.7-code": {
@@ -6558,9 +6582,9 @@
   "gemini/gemini-4-argon": {
    "provider": "gemini",
    "model": "gemini-4-argon",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.1,
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.2,
    "source": "https://ai.google.dev/gemini-api/docs/pricing",
    "firstSeen": "2026-10-18",
    "history": [
@@ -6569,6 +6593,12 @@
      "input": 2,
      "output": 10,
      "cacheRead": 0.1
+    },
+    {
+     "date": "2026-12-01",
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.2
     }
    ],
    "specs": {
@@ -6883,9 +6913,9 @@
   "gemini/gemini-4-carbon": {
    "provider": "gemini",
    "model": "gemini-4-carbon",
-   "input": 2,
-   "output": 10,
-   "cacheRead": 0.1,
+   "input": 4,
+   "output": 20,
+   "cacheRead": 0.2,
    "source": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
    "firstSeen": "2026-11-11",
    "history": [
@@ -6894,6 +6924,12 @@
      "input": 2,
      "output": 10,
      "cacheRead": 0.1
+    },
+    {
+     "date": "2026-12-01",
+     "input": 4,
+     "output": 20,
+     "cacheRead": 0.2
     }
    ],
    "specs": {
