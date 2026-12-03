@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-03",
+  "id": "gemini/gemini-2.5-pro",
+  "type": "changed",
+  "before": {
+   "input": 0.75,
+   "output": 3.75,
+   "cacheRead": 0.075
+  },
+  "after": {
+   "input": 1.25,
+   "output": 10,
+   "cacheRead": 0.125
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "id": "mistral/voxtral-small-latest",
+  "type": "changed",
+  "before": {
+   "input": 0.1,
+   "output": 0.4,
+   "cacheRead": 0.01
+  },
+  "after": {
+   "input": 0.1,
+   "output": 0.3,
+   "cacheRead": 0.01
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "id": "mistral/zai-glm-5-4",
+  "type": "added",
+  "after": {
+   "input": 1.4,
+   "output": 4.4,
+   "cacheRead": 0.14
+  }
+ },
+ {
+  "date": "2026-12-03",
+  "id": "mistral/glm-5-latest",
+  "type": "added",
+  "after": {
+   "input": 1.4,
+   "output": 4.4,
+   "cacheRead": 0.14
+  }
+ },
+ {
   "date": "2026-12-01",
   "id": "gemini/gemini-2.5-pro",
   "type": "changed",

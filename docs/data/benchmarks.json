@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01T12:00:28.352Z",
+ "asOf": "2026-12-03T00:00:30.161Z",
  "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
  "sourceUrl": "https://artificialanalysis.ai",
  "models": {
@@ -7,39 +7,39 @@
    "name": "Claude Fable 5.2 (Max, Default Fallback)",
    "slug": "anthropic/claude-fable-5.2-20261109",
    "scores": {
-    "intelligence": 64.8,
-    "engineering": 72.8,
-    "finance_and_accounting": 64.7,
-    "legal": 63.3
+    "intelligence": 65,
+    "engineering": 73,
+    "finance_and_accounting": 65,
+    "legal": 63
    }
   },
   "gpt-6-2-astra": {
-   "name": "GPT-6.2 Astra (Max)",
+   "name": "GPT-6.2 Astra (Xhigh)",
    "slug": "openai/gpt-6.2-astra-20261117",
    "scores": {
-    "intelligence": 62.2,
-    "engineering": 66.7,
-    "finance_and_accounting": 60.9,
-    "legal": 58.7
+    "intelligence": 62,
+    "engineering": 67,
+    "finance_and_accounting": 61,
+    "legal": 59
    }
   },
   "gemini-4-neon": {
    "name": "Gemini 4 Neon (Xhigh)",
    "slug": "google/gemini-4-neon-20261118",
    "scores": {
-    "intelligence": 61.5,
+    "intelligence": 62,
     "engineering": 67,
-    "finance_and_accounting": 65.1,
-    "legal": 63.8
+    "finance_and_accounting": 65,
+    "legal": 64
    }
   },
   "gemini-4-carbon": {
    "name": "Gemini 4 Carbon (High)",
    "slug": "google/gemini-4-carbon-20261110",
    "scores": {
-    "intelligence": 60.1,
-    "engineering": 65.4,
-    "finance_and_accounting": 62.6,
+    "intelligence": 60,
+    "engineering": 65,
+    "finance_and_accounting": 63,
     "legal": 62
    }
   },
@@ -47,9 +47,9 @@
    "name": "Claude Opus 5.5 (Max, Default Fallback)",
    "slug": "anthropic/claude-opus-5.5-20260921",
    "scores": {
-    "intelligence": 59.1,
-    "engineering": 65.3,
-    "finance_and_accounting": 59.4,
+    "intelligence": 59,
+    "engineering": 65,
+    "finance_and_accounting": 59,
     "legal": 58
    }
   },
@@ -57,9 +57,9 @@
    "name": "GPT-6.2 Sol (Max)",
    "slug": "openai/gpt-6.2-sol-20261117",
    "scores": {
-    "intelligence": 57.3,
-    "engineering": 61.2,
-    "finance_and_accounting": 57.2,
+    "intelligence": 57,
+    "engineering": 61,
+    "finance_and_accounting": 57,
     "legal": 55
    }
   },
@@ -67,60 +67,60 @@
    "name": "GPT-6 Astra (Max)",
    "slug": "openai/gpt-6-astra-20260903",
    "scores": {
-    "intelligence": 56.9,
-    "engineering": 61.8,
-    "finance_and_accounting": 57.4,
-    "legal": 55.7
+    "intelligence": 57,
+    "engineering": 62,
+    "finance_and_accounting": 57,
+    "legal": 56
    }
   },
   "claude-sonnet-5-5": {
    "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
    "slug": "anthropic/claude-sonnet-5.5-20260928",
    "scores": {
-    "intelligence": 54.7,
-    "engineering": 58.6,
-    "finance_and_accounting": 55.8,
-    "legal": 52.2
+    "intelligence": 55,
+    "engineering": 59,
+    "finance_and_accounting": 56,
+    "legal": 52
    }
   },
   "gpt-6-1-sol": {
    "name": "GPT-6.1 Sol (Max)",
    "slug": "openai/gpt-6.1-sol-20260929",
    "scores": {
-    "intelligence": 54.7,
-    "engineering": 59.4,
-    "finance_and_accounting": 56.2,
-    "legal": 53.7
+    "intelligence": 55,
+    "engineering": 59,
+    "finance_and_accounting": 56,
+    "legal": 54
    }
   },
   "gemini-4-hydrogen": {
    "name": "Gemini 4 Hydrogen (Xhigh)",
    "slug": "google/gemini-4-hydrogen-20261112",
    "scores": {
-    "intelligence": 54.1,
-    "engineering": 60.2,
-    "finance_and_accounting": 58.1,
-    "legal": 56.7
+    "intelligence": 54,
+    "engineering": 60,
+    "finance_and_accounting": 58,
+    "legal": 57
    }
   },
   "gpt-6-1-terra": {
    "name": "GPT-6.1 Terra (Max)",
    "slug": "openai/gpt-6.1-terra-20261026",
    "scores": {
-    "intelligence": 51.4,
-    "engineering": 54.8,
+    "intelligence": 51,
+    "engineering": 55,
     "finance_and_accounting": 49,
-    "legal": 46.4
+    "legal": 46
    }
   },
   "gemini-4-argon": {
    "name": "Gemini 4 Argon (High)",
    "slug": "google/gemini-4-argon-20261013",
    "scores": {
-    "intelligence": 50.5,
-    "engineering": 57.4,
-    "finance_and_accounting": 55.9,
-    "legal": 54.6
+    "intelligence": 51,
+    "engineering": 57,
+    "finance_and_accounting": 56,
+    "legal": 55
    }
   },
   "claude-fable-5-1": {
@@ -128,127 +128,137 @@
    "slug": "anthropic/claude-fable-5.1-20260831",
    "scores": {
     "intelligence": 50,
-    "engineering": 57.3,
-    "finance_and_accounting": 53.8,
-    "legal": 54.5
+    "engineering": 57,
+    "finance_and_accounting": 54,
+    "legal": 54
    }
   },
   "kimi-k3-1-pro": {
    "name": "Kimi K3.1 Pro",
    "slug": "moonshotai/kimi-k3.1-pro-20261023",
    "scores": {
-    "intelligence": 46.6,
+    "intelligence": 47,
     "engineering": 51,
-    "finance_and_accounting": 53.3,
-    "legal": 49.2
-   }
-  },
-  "claude-opus-5": {
-   "name": "Claude Opus 5 (Max)",
-   "slug": "anthropic/claude-opus-5-20260723",
-   "scores": {
-    "intelligence": 44.2,
-    "engineering": 51.3,
-    "finance_and_accounting": 49.7,
-    "legal": 50.9
-   }
-  },
-  "gpt-6-sol": {
-   "name": "GPT-6 Sol (Max)",
-   "slug": "openai/gpt-6-sol-20260922",
-   "scores": {
-    "intelligence": 44.1,
-    "engineering": 48.9,
-    "finance_and_accounting": 47.5,
-    "legal": 46.3
+    "finance_and_accounting": 53,
+    "legal": 49
    }
   },
   "muse-wonder": {
    "name": "Muse Wonder (Max)",
    "slug": "meta/muse-wonder-20261012",
    "scores": {
-    "intelligence": 43.7,
-    "engineering": 49.7,
-    "finance_and_accounting": 51.1,
-    "legal": 46.9
+    "intelligence": 44,
+    "engineering": 50,
+    "finance_and_accounting": 51,
+    "legal": 47
+   }
+  },
+  "gpt-6-sol": {
+   "name": "GPT-6 Sol (Max)",
+   "slug": "openai/gpt-6-sol-20260922",
+   "scores": {
+    "intelligence": 44,
+    "engineering": 49,
+    "finance_and_accounting": 47,
+    "legal": 46
+   }
+  },
+  "claude-opus-5": {
+   "name": "Claude Opus 5 (Max)",
+   "slug": "anthropic/claude-opus-5-20260723",
+   "scores": {
+    "intelligence": 44,
+    "engineering": 51,
+    "finance_and_accounting": 50,
+    "legal": 51
    }
   },
   "qwen4-max": {
    "name": "Qwen4 Max",
    "slug": "qwen/qwen4-max-20261115",
    "scores": {
-    "intelligence": 42.8,
+    "intelligence": 43,
     "engineering": 50,
-    "finance_and_accounting": 54.1,
-    "legal": 49.6
+    "finance_and_accounting": 54,
+    "legal": 50
    }
   },
   "step-5-preview": {
    "name": "Step 5",
    "slug": "stepfun/step-5-preview-20261008",
    "scores": {
-    "intelligence": 40.4,
-    "engineering": 47.8,
-    "finance_and_accounting": 51.8,
-    "legal": 46.9
+    "intelligence": 40,
+    "engineering": 48,
+    "finance_and_accounting": 52,
+    "legal": 47
    }
   },
-  "muse-spark-1-3": {
-   "name": "Muse Spark 1.3 (Max)",
-   "slug": "meta/muse-spark-1.3-20260902",
+  "ergo-1-0": {
+   "name": "Amazon Ergo",
+   "slug": "amazon/ergo-1.0-20261201",
    "scores": {
-    "intelligence": 36.6,
-    "engineering": 44.1,
-    "finance_and_accounting": 48.8,
-    "legal": 45.2
+    "intelligence": 38,
+    "engineering": 43,
+    "finance_and_accounting": 48,
+    "legal": 42
    }
   },
   "claude-haiku-5-5": {
    "name": "Claude Haiku 5.5 (Max)",
    "slug": "anthropic/claude-haiku-5.5-20261007",
    "scores": {
-    "intelligence": 36.5,
-    "engineering": 42.6,
-    "finance_and_accounting": 43.6,
-    "legal": 38.7
+    "intelligence": 37,
+    "engineering": 43,
+    "finance_and_accounting": 44,
+    "legal": 39
+   }
+  },
+  "muse-spark-1-3": {
+   "name": "Muse Spark 1.3 (Max)",
+   "slug": "meta/muse-spark-1.3-20260902",
+   "scores": {
+    "intelligence": 37,
+    "engineering": 44,
+    "finance_and_accounting": 49,
+    "legal": 45
    }
   },
   "muse-ember": {
    "name": "Muse Ember (Max)",
    "slug": "meta/muse-ember-20261109",
    "scores": {
-    "intelligence": 36.1,
-    "engineering": 41.8,
-    "finance_and_accounting": 44.6,
-    "legal": 38.5
+    "intelligence": 36,
+    "engineering": 42,
+    "finance_and_accounting": 45,
+    "legal": 38
    }
   },
   "grok-4-7": {
-   "name": "Grok 4.7 (Xhigh)",
+   "name": "Grok 4.7 (High)",
    "slug": "x-ai/grok-4.7-20260916",
    "scores": {
-    "intelligence": 35.4,
-    "engineering": 41.7,
-    "finance_and_accounting": 51.7,
-    "legal": 47.2
+    "intelligence": 35,
+    "engineering": 42,
+    "finance_and_accounting": 52,
+    "legal": 47
    }
   },
   "hy4": {
    "name": "Tencent Hy4",
    "slug": "tencent/hy4-20261104",
    "scores": {
-    "intelligence": 34.6,
-    "engineering": 41.1,
+    "intelligence": 35,
+    "engineering": 41,
     "finance_and_accounting": 38,
-    "legal": 35.4
+    "legal": 35
    }
   },
   "qwen3-8-max": {
    "name": "Qwen3.8 Max (0902)",
    "slug": "qwen/qwen3.8-max-20260902",
    "scores": {
-    "intelligence": 33.7,
-    "engineering": 39.3,
+    "intelligence": 34,
+    "engineering": 39,
     "finance_and_accounting": 45,
     "legal": 41
    }
@@ -257,19 +267,19 @@
    "name": "DeepSeek V4.1 Flash 1017 (Max)",
    "slug": "deepseek/deepseek-v4.1-flash-20261017",
    "scores": {
-    "intelligence": 32.4,
-    "engineering": 37.5,
-    "finance_and_accounting": 42.2,
-    "legal": 37.7
+    "intelligence": 32,
+    "engineering": 37,
+    "finance_and_accounting": 42,
+    "legal": 38
    }
   },
   "gpt-5-6-terra": {
    "name": "GPT-5.6 Terra (Max)",
    "slug": "openai/gpt-5.6-terra-20260709",
    "scores": {
-    "intelligence": 32.2,
-    "engineering": 36.6,
-    "finance_and_accounting": 34.6,
+    "intelligence": 32,
+    "engineering": 37,
+    "finance_and_accounting": 35,
     "legal": 32
    }
   },
@@ -277,10 +287,10 @@
    "name": "GLM-5.3 (Max)",
    "slug": "z-ai/glm-5.3-20260816",
    "scores": {
-    "intelligence": 31.6,
-    "engineering": 37.5,
-    "finance_and_accounting": 42.1,
-    "legal": 35.8
+    "intelligence": 32,
+    "engineering": 38,
+    "finance_and_accounting": 42,
+    "legal": 36
    }
   },
   "grok-4-6": {
@@ -288,38 +298,38 @@
    "slug": "x-ai/grok-4.6-20260810",
    "scores": {
     "intelligence": 31,
-    "engineering": 37.4,
-    "finance_and_accounting": 47.6,
-    "legal": 43.5
-   }
-  },
-  "gemini-3-8-flash": {
-   "name": "Gemini 3.8 Flash (High)",
-   "slug": "google/gemini-3.8-flash-20260902",
-   "scores": {
-    "intelligence": 30.7,
-    "engineering": 38.7,
-    "finance_and_accounting": 42.4,
-    "legal": 41.7
+    "engineering": 37,
+    "finance_and_accounting": 48,
+    "legal": 43
    }
   },
   "inkling-2-small": {
    "name": "Inkling 2 Small",
    "slug": "thinkingmachines/inkling-2-small-20261107",
    "scores": {
-    "intelligence": 30.7,
-    "engineering": 38.9,
-    "finance_and_accounting": 44.3,
-    "legal": 41.6
+    "intelligence": 31,
+    "engineering": 39,
+    "finance_and_accounting": 44,
+    "legal": 42
+   }
+  },
+  "gemini-3-8-flash": {
+   "name": "Gemini 3.8 Flash (High)",
+   "slug": "google/gemini-3.8-flash-20260902",
+   "scores": {
+    "intelligence": 31,
+    "engineering": 39,
+    "finance_and_accounting": 42,
+    "legal": 42
    }
   },
   "mimo-v2-6-pro": {
    "name": "MiMo-V2.6-Pro",
    "slug": "xiaomi/mimo-v2.6-pro-20260921",
    "scores": {
-    "intelligence": 29.9,
-    "engineering": 34.3,
-    "finance_and_accounting": 38.9,
+    "intelligence": 30,
+    "engineering": 34,
+    "finance_and_accounting": 39,
     "legal": 35
    }
   },
@@ -327,129 +337,129 @@
    "name": "Ling 3.1 Flash 1019",
    "slug": "inclusionai/ling-3.1-flash-20261002",
    "scores": {
-    "intelligence": 29.7,
-    "engineering": 35.5,
-    "finance_and_accounting": 42.6,
-    "legal": 35.5
+    "intelligence": 30,
+    "engineering": 36,
+    "finance_and_accounting": 43,
+    "legal": 36
    }
   },
   "minimax-m3-1-flash": {
    "name": "MiniMax-M3.1-Flash",
    "slug": "minimax/minimax-m3.1-flash-20261019",
    "scores": {
-    "intelligence": 29.1,
-    "engineering": 34.3,
-    "finance_and_accounting": 39.1,
-    "legal": 33
-   }
-  },
-  "qwen3-8-flash": {
-   "name": "Qwen3.8-Flash-Next",
-   "slug": "qwen/qwen3.8-flash-20260826",
-   "scores": {
-    "intelligence": 28.5,
-    "engineering": 32.9,
+    "intelligence": 29,
+    "engineering": 34,
     "finance_and_accounting": 39,
-    "legal": 35.1
-   }
-  },
-  "gpt-6-luna": {
-   "name": "GPT-6 Luna (Max)",
-   "slug": "openai/gpt-6-luna-20260922",
-   "scores": {
-    "intelligence": 27.9,
-    "engineering": 33.3,
-    "finance_and_accounting": 33.9,
-    "legal": 32.2
+    "legal": 33
    }
   },
   "glm-5-3-flash": {
    "name": "GLM-5.3-Flash (Max)",
    "slug": "z-ai/glm-5.3-flash-20260826",
    "scores": {
-    "intelligence": 27.7,
-    "engineering": 34.4,
-    "finance_and_accounting": 38.8,
-    "legal": 34.8
+    "intelligence": 28,
+    "engineering": 34,
+    "finance_and_accounting": 39,
+    "legal": 35
+   }
+  },
+  "gpt-6-luna": {
+   "name": "GPT-6 Luna (Max)",
+   "slug": "openai/gpt-6-luna-20260922",
+   "scores": {
+    "intelligence": 28,
+    "engineering": 33,
+    "finance_and_accounting": 34,
+    "legal": 32
+   }
+  },
+  "qwen3-8-flash": {
+   "name": "Qwen3.8-Flash-Next",
+   "slug": "qwen/qwen3.8-flash-20260826",
+   "scores": {
+    "intelligence": 28,
+    "engineering": 33,
+    "finance_and_accounting": 39,
+    "legal": 35
    }
   },
   "mimo-v2-6-flash": {
    "name": "MiMo-V2.6-Flash",
    "slug": "xiaomi/mimo-v2.6-flash-20260921",
    "scores": {
-    "intelligence": 26.8,
-    "engineering": 31.1,
-    "finance_and_accounting": 36.9,
-    "legal": 33.8
+    "intelligence": 27,
+    "engineering": 31,
+    "finance_and_accounting": 37,
+    "legal": 34
    }
   },
   "mistral-large-4-0": {
    "name": "Mistral Large 4 (High)",
    "slug": "mistralai/mistral-large-4-0-20261006",
    "scores": {
-    "intelligence": 26.1,
-    "engineering": 33.4,
-    "finance_and_accounting": 39.1,
-    "legal": 34.6
+    "intelligence": 26,
+    "engineering": 33,
+    "finance_and_accounting": 39,
+    "legal": 35
    }
   },
   "muse-spark-open": {
    "name": "Muse Spark Open (Xhigh)",
    "slug": "meta/muse-spark-open-20261015",
    "scores": {
-    "intelligence": 24.9,
-    "engineering": 35.1,
+    "intelligence": 25,
+    "engineering": 35,
     "finance_and_accounting": 42,
-    "legal": 39.6
+    "legal": 40
    }
   },
   "gpt-5-6-luna": {
    "name": "GPT-5.6 Luna (Max)",
    "slug": "openai/gpt-5.6-luna-20260709",
    "scores": {
-    "intelligence": 23.8,
-    "engineering": 29.4,
-    "finance_and_accounting": 31.8,
-    "legal": 27.7
-   }
-  },
-  "ling-3-2-air": {
-   "name": "Ling-3.2-air",
-   "slug": "inclusionai/ling-3.2-air-20261125",
-   "scores": {
-    "intelligence": 23.4,
-    "engineering": 28.8,
-    "finance_and_accounting": 36.8,
-    "legal": 29.4
+    "intelligence": 24,
+    "engineering": 29,
+    "finance_and_accounting": 32,
+    "legal": 28
    }
   },
   "deepseek-v4-pro": {
    "name": "DeepSeek V4 Pro 0813 (Max)",
    "slug": "deepseek/deepseek-v4-pro-20260813",
    "scores": {
-    "intelligence": 23.1,
-    "engineering": 29.8,
-    "finance_and_accounting": 30.4,
-    "legal": 27.5
+    "intelligence": 23,
+    "engineering": 30,
+    "finance_and_accounting": 30,
+    "legal": 28
+   }
+  },
+  "ling-3-2-air": {
+   "name": "Ling-3.2-air",
+   "slug": "inclusionai/ling-3.2-air-20261125",
+   "scores": {
+    "intelligence": 23,
+    "engineering": 29,
+    "finance_and_accounting": 37,
+    "legal": 29
    }
   },
   "qwen3-8-27b": {
    "name": "Qwen3.8 27B (Xhigh)",
    "slug": "qwen/qwen3.8-27b-20260814",
    "scores": {
-    "intelligence": 20.1,
-    "engineering": 28.1,
-    "finance_and_accounting": 35.5,
-    "legal": 33.2
+    "intelligence": 20,
+    "engineering": 28,
+    "finance_and_accounting": 36,
+    "legal": 33
    }
   },
   "inkling-2-mini": {
    "name": "Inkling 2 Mini",
    "slug": "thinkingmachines/inkling-2-mini-20261120",
    "scores": {
-    "intelligence": 20.1,
-    "engineering": 27.6,
-    "finance_and_accounting": 35.3,
+    "intelligence": 20,
+    "engineering": 28,
+    "finance_and_accounting": 35,
     "legal": 31
    }
   },
@@ -458,108 +468,108 @@
    "slug": "minimax/minimax-m3-20260531",
    "scores": {
     "intelligence": 19,
-    "engineering": 26.3,
-    "finance_and_accounting": 25.1,
-    "legal": 23.5
+    "engineering": 26,
+    "finance_and_accounting": 25,
+    "legal": 24
    }
   },
   "beam-1-0-501b-a23b": {
    "name": "Beam 1.0",
    "slug": "reflection/beam-1.0-501b-a23b-20261016",
    "scores": {
-    "intelligence": 17.7,
-    "engineering": 25.2,
-    "finance_and_accounting": 30.2,
-    "legal": 28.1
+    "intelligence": 18,
+    "engineering": 25,
+    "finance_and_accounting": 30,
+    "legal": 28
    }
   },
   "kimi-k3": {
    "name": "Kimi K3 (Low)",
    "slug": "moonshotai/kimi-k3-20260715",
    "scores": {
-    "intelligence": 17.4,
-    "engineering": 22.8,
-    "finance_and_accounting": 28.3,
-    "legal": 27.7
-   }
-  },
-  "solar-pro4": {
-   "name": "Solar Pro 4",
-   "slug": "upstage/solar-pro4-20260810",
-   "scores": {
-    "intelligence": 14.2,
-    "engineering": 24.4,
-    "finance_and_accounting": 28.4,
-    "legal": 25.1
+    "intelligence": 17,
+    "engineering": 23,
+    "finance_and_accounting": 28,
+    "legal": 28
    }
   },
   "nemotron-3-5-super-vl": {
    "name": "Nemotron 3.5 Super VL",
    "slug": "nvidia/nemotron-3.5-super-vl-20261015",
    "scores": {
-    "intelligence": 13.6,
-    "engineering": 23.5,
-    "finance_and_accounting": 26.7,
-    "legal": 25.3
+    "intelligence": 14,
+    "engineering": 23,
+    "finance_and_accounting": 27,
+    "legal": 25
    }
   },
-  "inkling-small": {
-   "name": "Inkling Small",
-   "slug": "thinkingmachines/inkling-small-20260730",
+  "solar-pro4": {
+   "name": "Solar Pro 4",
+   "slug": "upstage/solar-pro4-20260810",
    "scores": {
-    "intelligence": 12.9,
-    "engineering": 23.1,
-    "finance_and_accounting": 23.7,
-    "legal": 21.7
+    "intelligence": 14,
+    "engineering": 24,
+    "finance_and_accounting": 28,
+    "legal": 25
    }
   },
   "inkling": {
    "name": "Inkling (Xhigh)",
    "slug": "thinkingmachines/inkling-20260715",
    "scores": {
-    "intelligence": 12.5,
+    "intelligence": 13,
     "engineering": 22,
-    "finance_and_accounting": 23.2,
-    "legal": 23.1
+    "finance_and_accounting": 23,
+    "legal": 23
    }
   },
-  "nemotron-3-ultra-550b-a55b": {
-   "name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
-   "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+  "inkling-small": {
+   "name": "Inkling Small",
+   "slug": "thinkingmachines/inkling-small-20260730",
    "scores": {
-    "intelligence": 11.8,
-    "engineering": 22.8,
-    "finance_and_accounting": 24.2,
-    "legal": 22.6
+    "intelligence": 13,
+    "engineering": 23,
+    "finance_and_accounting": 24,
+    "legal": 22
    }
   },
   "gemini-3-5-flash-lite": {
    "name": "Gemini 3.5 Flash-Lite",
    "slug": "google/gemini-3.5-flash-lite-20260721",
    "scores": {
-    "intelligence": 11.7,
-    "engineering": 21.2,
-    "finance_and_accounting": 23.3,
-    "legal": 23.9
+    "intelligence": 12,
+    "engineering": 21,
+    "finance_and_accounting": 23,
+    "legal": 24
+   }
+  },
+  "nemotron-3-ultra-550b-a55b": {
+   "name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
+   "slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+   "scores": {
+    "intelligence": 12,
+    "engineering": 23,
+    "finance_and_accounting": 24,
+    "legal": 23
    }
   },
   "midm-k-3-0-pro": {
    "name": "Mi:dm K 3.0 Pro",
    "slug": "kt/midm-k-3.0-pro",
    "scores": {
-    "intelligence": 10.6,
+    "intelligence": 11,
     "engineering": 21,
-    "finance_and_accounting": 22.8,
-    "legal": 21.6
+    "finance_and_accounting": 23,
+    "legal": 22
    }
   },
   "claude-4-5-haiku": {
    "name": "Claude 4.5 Haiku (Reasoning)",
    "slug": "anthropic/claude-4.5-haiku-20251001",
    "scores": {
-    "intelligence": 7.4,
+    "intelligence": 7,
     "engineering": 17,
-    "finance_and_accounting": 19.4,
+    "finance_and_accounting": 19,
     "legal": 18
    }
   },
@@ -567,30 +577,40 @@
    "name": "Muse Glimmer (High)",
    "slug": "meta/muse-glimmer-30b-20260810",
    "scores": {
-    "intelligence": 6.3,
-    "engineering": 15.4,
+    "intelligence": 6,
+    "engineering": 15,
     "finance_and_accounting": 10,
-    "legal": 12.5
-   }
-  },
-  "gemini-3-1-flash-lite-preview": {
-   "name": "Gemini 3.1 Flash-Lite",
-   "slug": "google/gemini-3.1-flash-lite-preview-20260303",
-   "scores": {
-    "intelligence": 6.2,
-    "engineering": 14.6,
-    "finance_and_accounting": 12.1,
-    "legal": 14.7
+    "legal": 13
    }
   },
   "command-a-plus-05-2026": {
    "name": "Command A+",
    "slug": "cohere/command-a-plus-05-2026",
    "scores": {
-    "intelligence": 6.2,
-    "engineering": 16.4,
+    "intelligence": 6,
+    "engineering": 16,
     "finance_and_accounting": 17,
-    "legal": 15.9
+    "legal": 16
+   }
+  },
+  "nemotron-3-5-lightning": {
+   "name": "Nemotron 3.5 Lightning",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "scores": {
+    "intelligence": 6,
+    "engineering": 15,
+    "finance_and_accounting": 15,
+    "legal": 14
+   }
+  },
+  "gemini-3-1-flash-lite-preview": {
+   "name": "Gemini 3.1 Flash-Lite",
+   "slug": "google/gemini-3.1-flash-lite-preview-20260303",
+   "scores": {
+    "intelligence": 6,
+    "engineering": 15,
+    "finance_and_accounting": 12,
+    "legal": 15
    }
   },
   "lfm-3-1-7b": {
@@ -598,49 +618,19 @@
    "slug": "liquid/lfm-3-1.7b-20261106",
    "scores": {
     "intelligence": 6,
-    "engineering": 16.3,
-    "finance_and_accounting": 16.8,
-    "legal": 16.1
-   }
-  },
-  "nemotron-3-5-lightning": {
-   "name": "Nemotron 3.5 Lightning",
-   "slug": "nvidia/nemotron-3.5-lightning-20260807",
-   "scores": {
-    "intelligence": 5.5,
-    "engineering": 15.5,
-    "finance_and_accounting": 14.9,
-    "legal": 14.2
+    "engineering": 16,
+    "finance_and_accounting": 17,
+    "legal": 16
    }
   },
   "mistral-medium-3-5": {
    "name": "Mistral Medium 3.5",
    "slug": "mistralai/mistral-medium-3.5-20260430",
    "scores": {
-    "intelligence": 4.6,
-    "engineering": 12.2,
-    "finance_and_accounting": 11.1,
-    "legal": 9.7
-   }
-  },
-  "gemma-4-31b-it": {
-   "name": "Gemma 4 31B (Reasoning)",
-   "slug": "google/gemma-4-31b-it-20260402",
-   "scores": {
-    "intelligence": 4.4,
-    "engineering": 11.9,
-    "finance_and_accounting": 8.2,
-    "legal": 7.3
-   }
-  },
-  "mistral-small-2603": {
-   "name": "Mistral Small 4 (Reasoning)",
-   "slug": "mistralai/mistral-small-2603",
-   "scores": {
-    "intelligence": 4.3,
-    "engineering": 13.3,
-    "finance_and_accounting": 11.6,
-    "legal": 11.6
+    "intelligence": 5,
+    "engineering": 12,
+    "finance_and_accounting": 11,
+    "legal": 10
    }
   },
   "gemma-4-26b-a4b-it": {
@@ -648,36 +638,56 @@
    "slug": "google/gemma-4-26b-a4b-it-20260403",
    "scores": {
     "intelligence": 4,
-    "engineering": 11.1,
-    "finance_and_accounting": 7.1,
-    "legal": 6.9
+    "engineering": 11,
+    "finance_and_accounting": 7,
+    "legal": 7
    }
   },
   "gpt-oss-120b": {
    "name": "gpt-oss-120b (High)",
    "slug": "openai/gpt-oss-120b",
    "scores": {
-    "intelligence": 3.8,
-    "engineering": 11.2,
-    "finance_and_accounting": 7.8,
-    "legal": 8.1
+    "intelligence": 4,
+    "engineering": 11,
+    "finance_and_accounting": 8,
+    "legal": 8
+   }
+  },
+  "mistral-small-2603": {
+   "name": "Mistral Small 4 (Reasoning)",
+   "slug": "mistralai/mistral-small-2603",
+   "scores": {
+    "intelligence": 4,
+    "engineering": 13,
+    "finance_and_accounting": 12,
+    "legal": 12
+   }
+  },
+  "gemma-4-31b-it": {
+   "name": "Gemma 4 31B (Reasoning)",
+   "slug": "google/gemma-4-31b-it-20260402",
+   "scores": {
+    "intelligence": 4,
+    "engineering": 12,
+    "finance_and_accounting": 8,
+    "legal": 7
    }
   },
   "north-mini-code": {
    "name": "North Mini Code",
    "slug": "cohere/north-mini-code-20260617",
    "scores": {
-    "intelligence": 3.4,
-    "engineering": 9.9,
-    "finance_and_accounting": 9.3,
-    "legal": 7.9
+    "intelligence": 3,
+    "engineering": 10,
+    "finance_and_accounting": 9,
+    "legal": 8
    }
   },
   "qwen3-8-2-4t-a95b": {
    "name": "Qwen3.8 2.4T A95B",
    "slug": "qwen/qwen3.8-2.4t-a95b-20260812",
    "scores": {
-    "finance_and_accounting": 41.3,
+    "finance_and_accounting": 41,
     "legal": 37
    }
   },
@@ -685,16 +695,16 @@
    "name": "GLM-5.2 (Max)",
    "slug": "z-ai/glm-5.2-20260616",
    "scores": {
-    "finance_and_accounting": 32.1,
-    "legal": 28.5
+    "finance_and_accounting": 32,
+    "legal": 29
    }
   },
   "granite-4-2-8b": {
    "name": "Granite 4.2 8B",
    "slug": "ibm-granite/granite-4.2-8b-20260831",
    "scores": {
-    "finance_and_accounting": 14.8,
-    "legal": 14.6
+    "finance_and_accounting": 15,
+    "legal": 15
    }
   }
  }

@@ -1156,7 +1156,9 @@
     "cacheRead": 0.075
    },
    "backfill": false,
-   "flags": [],
+   "flags": [
+    "flipflop"
+   ],
    "status": "pending",
    "announced": null,
    "link": null,
@@ -1250,6 +1252,30 @@
    "link": null,
    "note": null,
    "listed": "2026-12-01"
+  },
+  "gemini/gemini-2.5-pro@2026-12-03": {
+   "id": "gemini/gemini-2.5-pro",
+   "date": "2026-12-03",
+   "kind": "text",
+   "before": {
+    "input": 0.75,
+    "output": 3.75,
+    "cacheRead": 0.075
+   },
+   "after": {
+    "input": 1.25,
+    "output": 10,
+    "cacheRead": 0.125
+   },
+   "backfill": false,
+   "flags": [
+    "flipflop"
+   ],
+   "status": "pending",
+   "announced": null,
+   "link": null,
+   "note": null,
+   "listed": "2026-12-03"
   }
  }
 }
