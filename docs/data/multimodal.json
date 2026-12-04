@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T00:08:07.275Z",
+ "updatedAt": "2026-12-04T02:58:36.274Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "notes": {
   "music": {
@@ -875,7 +875,8 @@
       "perImage": 0.02
      }
     }
-   ]
+   ],
+   "removed": "2026-12-04"
   },
   "google/imagen-3.0-generate": {
    "modality": "image",
@@ -897,7 +898,8 @@
       "perImage": 0.04
      }
     }
-   ]
+   ],
+   "removed": "2026-12-04"
   },
   "google/lyria-3-clip": {
    "modality": "music",
@@ -3199,9 +3201,49 @@
      }
     }
    ]
+  },
+  "elevenlabs/scribe_v3_live": {
+   "modality": "stt",
+   "vendor": "elevenlabs",
+   "model": "scribe_v3_live",
+   "native": {
+    "perSecond": 0.000061111
+   },
+   "std": 0.22,
+   "estimate": false,
+   "tier": "flagship",
+   "source": "https://elevenlabs.io/pricing/api",
+   "firstSeen": "2026-12-04",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "std": 0.22,
+     "native": {
+      "perSecond": 0.000061111
+     }
+    }
+   ]
   }
  },
  "changes": [
+  {
+   "date": "2026-12-04",
+   "id": "elevenlabs/scribe_v3_live",
+   "type": "added",
+   "after": 0.22
+  },
+  {
+   "date": "2026-12-04",
+   "id": "google/imagen-3.0-fast-generate",
+   "type": "removed",
+   "before": 0.02
+  },
+  {
+   "date": "2026-12-04",
+   "id": "google/imagen-3.0-generate",
+   "type": "removed",
+   "before": 0.04
+  },
   {
    "date": "2026-11-26",
    "id": "bytedance/doubao-seedream-4-0",
