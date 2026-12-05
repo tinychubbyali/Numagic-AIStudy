@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T20:35:58.980Z",
+ "asOf": "2026-12-05T00:00:30.586Z",
  "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
  "sourceUrl": "https://artificialanalysis.ai",
  "models": {
@@ -13,16 +13,6 @@
     "legal": 63
    }
   },
-  "gpt-6-2-astra": {
-   "name": "GPT-6.2 Astra (Xhigh)",
-   "slug": "openai/gpt-6.2-astra-20261117",
-   "scores": {
-    "intelligence": 62,
-    "engineering": 67,
-    "finance_and_accounting": 61,
-    "legal": 59
-   }
-  },
   "gemini-4-neon": {
    "name": "Gemini 4 Neon (Xhigh)",
    "slug": "google/gemini-4-neon-20261118",
@@ -31,6 +21,16 @@
     "engineering": 67,
     "finance_and_accounting": 65,
     "legal": 64
+   }
+  },
+  "gpt-6-2-astra": {
+   "name": "GPT-6.2 Astra (Xhigh)",
+   "slug": "openai/gpt-6.2-astra-20261117",
+   "scores": {
+    "intelligence": 62,
+    "engineering": 67,
+    "finance_and_accounting": 61,
+    "legal": 59
    }
   },
   "gemini-4-carbon": {
@@ -53,16 +53,6 @@
     "legal": 58
    }
   },
-  "gpt-6-2-sol": {
-   "name": "GPT-6.2 Sol (Max)",
-   "slug": "openai/gpt-6.2-sol-20261117",
-   "scores": {
-    "intelligence": 57,
-    "engineering": 61,
-    "finance_and_accounting": 57,
-    "legal": 55
-   }
-  },
   "gpt-6-astra": {
    "name": "GPT-6 Astra (Max)",
    "slug": "openai/gpt-6-astra-20260903",
@@ -71,6 +61,16 @@
     "engineering": 62,
     "finance_and_accounting": 57,
     "legal": 56
+   }
+  },
+  "gpt-6-2-sol": {
+   "name": "GPT-6.2 Sol (Max)",
+   "slug": "openai/gpt-6.2-sol-20261117",
+   "scores": {
+    "intelligence": 57,
+    "engineering": 61,
+    "finance_and_accounting": 57,
+    "legal": 55
    }
   },
   "gpt-6-1-sol": {
@@ -133,6 +133,16 @@
     "legal": 54
    }
   },
+  "minimax-m4": {
+   "name": "MiniMax-M4",
+   "slug": "minimax/minimax-m4-20261203",
+   "scores": {
+    "intelligence": 47,
+    "engineering": 51,
+    "finance_and_accounting": 53,
+    "legal": 46
+   }
+  },
   "kimi-k3-1-pro": {
    "name": "Kimi K3.1 Pro",
    "slug": "moonshotai/kimi-k3.1-pro-20261023",
@@ -141,6 +151,16 @@
     "engineering": 51,
     "finance_and_accounting": 53,
     "legal": 49
+   }
+  },
+  "claude-opus-5": {
+   "name": "Claude Opus 5 (Max)",
+   "slug": "anthropic/claude-opus-5-20260723",
+   "scores": {
+    "intelligence": 44,
+    "engineering": 51,
+    "finance_and_accounting": 50,
+    "legal": 51
    }
   },
   "gpt-6-sol": {
@@ -163,16 +183,6 @@
     "legal": 47
    }
   },
-  "claude-opus-5": {
-   "name": "Claude Opus 5 (Max)",
-   "slug": "anthropic/claude-opus-5-20260723",
-   "scores": {
-    "intelligence": 44,
-    "engineering": 51,
-    "finance_and_accounting": 50,
-    "legal": 51
-   }
-  },
   "qwen4-max": {
    "name": "Qwen4 Max",
    "slug": "qwen/qwen4-max-20261115",
@@ -181,6 +191,16 @@
     "engineering": 50,
     "finance_and_accounting": 54,
     "legal": 50
+   }
+  },
+  "glm-5-4": {
+   "name": "GLM-5.4 (Max)",
+   "slug": "z-ai/glm-5.4-20261202",
+   "scores": {
+    "intelligence": 42,
+    "engineering": 48,
+    "finance_and_accounting": 51,
+    "legal": 43
    }
   },
   "step-5-preview": {
@@ -233,16 +253,6 @@
     "legal": 38
    }
   },
-  "grok-4-7": {
-   "name": "Grok 4.7 (High)",
-   "slug": "x-ai/grok-4.7-20260916",
-   "scores": {
-    "intelligence": 35,
-    "engineering": 42,
-    "finance_and_accounting": 52,
-    "legal": 47
-   }
-  },
   "hy4": {
    "name": "Tencent Hy4",
    "slug": "tencent/hy4-20261104",
@@ -251,6 +261,16 @@
     "engineering": 41,
     "finance_and_accounting": 38,
     "legal": 35
+   }
+  },
+  "grok-4-7": {
+   "name": "Grok 4.7 (High)",
+   "slug": "x-ai/grok-4.7-20260916",
+   "scores": {
+    "intelligence": 35,
+    "engineering": 42,
+    "finance_and_accounting": 52,
+    "legal": 47
    }
   },
   "qwen3-8-max": {
@@ -353,16 +373,6 @@
     "legal": 33
    }
   },
-  "gpt-6-luna": {
-   "name": "GPT-6 Luna (Max)",
-   "slug": "openai/gpt-6-luna-20260922",
-   "scores": {
-    "intelligence": 28,
-    "engineering": 33,
-    "finance_and_accounting": 34,
-    "legal": 32
-   }
-  },
   "glm-5-3-flash": {
    "name": "GLM-5.3-Flash (Max)",
    "slug": "z-ai/glm-5.3-flash-20260826",
@@ -371,6 +381,16 @@
     "engineering": 34,
     "finance_and_accounting": 39,
     "legal": 35
+   }
+  },
+  "gpt-6-luna": {
+   "name": "GPT-6 Luna (Max)",
+   "slug": "openai/gpt-6-luna-20260922",
+   "scores": {
+    "intelligence": 28,
+    "engineering": 33,
+    "finance_and_accounting": 34,
+    "legal": 32
    }
   },
   "qwen3-8-flash": {
@@ -400,6 +420,16 @@
     "intelligence": 26,
     "engineering": 33,
     "finance_and_accounting": 39,
+    "legal": 35
+   }
+  },
+  "qwen4-35b-a3b": {
+   "name": "Qwen4 35B A3B (Xhigh)",
+   "slug": "qwen/qwen4-35b-a3b-20261203",
+   "scores": {
+    "intelligence": 25,
+    "engineering": 32,
+    "finance_and_accounting": 40,
     "legal": 35
    }
   },
@@ -583,6 +613,16 @@
     "legal": 18
    }
   },
+  "nemotron-3-5-lightning": {
+   "name": "Nemotron 3.5 Lightning",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
+   "scores": {
+    "intelligence": 6,
+    "engineering": 15,
+    "finance_and_accounting": 15,
+    "legal": 14
+   }
+  },
   "command-a-plus-05-2026": {
    "name": "Command A+",
    "slug": "cohere/command-a-plus-05-2026",
@@ -601,16 +641,6 @@
     "engineering": 15,
     "finance_and_accounting": 10,
     "legal": 13
-   }
-  },
-  "nemotron-3-5-lightning": {
-   "name": "Nemotron 3.5 Lightning",
-   "slug": "nvidia/nemotron-3.5-lightning-20260807",
-   "scores": {
-    "intelligence": 6,
-    "engineering": 15,
-    "finance_and_accounting": 15,
-    "legal": 14
    }
   },
   "gemini-3-1-flash-lite-preview": {
@@ -663,16 +693,6 @@
     "legal": 7
    }
   },
-  "gpt-oss-120b": {
-   "name": "gpt-oss-120b (High)",
-   "slug": "openai/gpt-oss-120b",
-   "scores": {
-    "intelligence": 4,
-    "engineering": 11,
-    "finance_and_accounting": 8,
-    "legal": 8
-   }
-  },
   "gemma-4-31b-it": {
    "name": "Gemma 4 31B (Reasoning)",
    "slug": "google/gemma-4-31b-it-20260402",
@@ -681,6 +701,16 @@
     "engineering": 12,
     "finance_and_accounting": 8,
     "legal": 7
+   }
+  },
+  "gpt-oss-120b": {
+   "name": "gpt-oss-120b (High)",
+   "slug": "openai/gpt-oss-120b",
+   "scores": {
+    "intelligence": 4,
+    "engineering": 11,
+    "finance_and_accounting": 8,
+    "legal": 8
    }
   },
   "north-mini-code": {

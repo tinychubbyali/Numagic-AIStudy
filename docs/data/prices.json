@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-04T02:58:19.231Z",
+ "updatedAt": "2026-12-05T10:24:54.494Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.294314,
-   "CNY": 6.673478
+   "SGD": 1.295319,
+   "CNY": 6.68063
   }
  },
  "models": {
@@ -3280,7 +3280,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2027-04-30"
    }
   },
   "mistral/voxtral-small-latest": {
@@ -3729,7 +3729,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2027-04-30"
    }
   },
   "mistral/mistral-medium-latest": {
@@ -5726,7 +5726,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2027-04-30"
    }
   },
   "mistral/mistral-vibe-cli-with-tools": {
@@ -5753,7 +5753,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2027-04-30"
    }
   },
   "mistral/mistral-vibe-cli-fast": {
@@ -5805,7 +5805,7 @@
     "caps": [
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-12-31"
    }
   },
   "mistral/mistral-code-fim-latest": {
@@ -5830,7 +5830,7 @@
     "caps": [
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-12-31"
    }
   },
   "mistral/mistral-code-agent-latest": {
