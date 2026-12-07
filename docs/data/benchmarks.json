@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05T12:00:24.711Z",
+ "asOf": "2026-12-06T12:00:30.148Z",
  "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
  "sourceUrl": "https://artificialanalysis.ai",
  "models": {
@@ -13,16 +13,6 @@
     "legal": 63
    }
   },
-  "gemini-4-neon": {
-   "name": "Gemini 4 Neon (Xhigh)",
-   "slug": "google/gemini-4-neon-20261118",
-   "scores": {
-    "intelligence": 62,
-    "engineering": 67,
-    "finance_and_accounting": 65,
-    "legal": 64
-   }
-  },
   "gpt-6-2-astra": {
    "name": "GPT-6.2 Astra (Xhigh)",
    "slug": "openai/gpt-6.2-astra-20261117",
@@ -31,6 +21,16 @@
     "engineering": 67,
     "finance_and_accounting": 61,
     "legal": 59
+   }
+  },
+  "gemini-4-neon": {
+   "name": "Gemini 4 Neon (Xhigh)",
+   "slug": "google/gemini-4-neon-20261118",
+   "scores": {
+    "intelligence": 62,
+    "engineering": 67,
+    "finance_and_accounting": 65,
+    "legal": 64
    }
   },
   "gemini-4-carbon": {
@@ -283,6 +283,16 @@
     "legal": 41
    }
   },
+  "ling-3-2-flash": {
+   "name": "Ling 3.2 Flash",
+   "slug": "inclusionai/ling-3.2-flash-20261113",
+   "scores": {
+    "intelligence": 33,
+    "engineering": 37,
+    "finance_and_accounting": 45,
+    "legal": 38
+   }
+  },
   "deepseek-v4-1-flash": {
    "name": "DeepSeek V4.1 Flash 1017 (Max)",
    "slug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -343,16 +353,6 @@
     "legal": 43
    }
   },
-  "mimo-v2-6-pro": {
-   "name": "MiMo-V2.6-Pro",
-   "slug": "xiaomi/mimo-v2.6-pro-20260921",
-   "scores": {
-    "intelligence": 30,
-    "engineering": 34,
-    "finance_and_accounting": 39,
-    "legal": 35
-   }
-  },
   "ling-3-1-flash": {
    "name": "Ling 3.1 Flash 1019",
    "slug": "inclusionai/ling-3.1-flash-20261002",
@@ -361,6 +361,16 @@
     "engineering": 36,
     "finance_and_accounting": 43,
     "legal": 36
+   }
+  },
+  "mimo-v2-6-pro": {
+   "name": "MiMo-V2.6-Pro",
+   "slug": "xiaomi/mimo-v2.6-pro-20260921",
+   "scores": {
+    "intelligence": 30,
+    "engineering": 34,
+    "finance_and_accounting": 39,
+    "legal": 35
    }
   },
   "minimax-m3-1-flash": {
@@ -463,16 +473,6 @@
     "legal": 28
    }
   },
-  "deepseek-v4-pro": {
-   "name": "DeepSeek V4 Pro 0813 (Max)",
-   "slug": "deepseek/deepseek-v4-pro-20260813",
-   "scores": {
-    "intelligence": 23,
-    "engineering": 30,
-    "finance_and_accounting": 30,
-    "legal": 28
-   }
-  },
   "ling-3-2-air": {
    "name": "Ling-3.2-air",
    "slug": "inclusionai/ling-3.2-air-20261125",
@@ -483,14 +483,14 @@
     "legal": 29
    }
   },
-  "inkling-2-mini": {
-   "name": "Inkling 2 Mini",
-   "slug": "thinkingmachines/inkling-2-mini-20261120",
+  "deepseek-v4-pro": {
+   "name": "DeepSeek V4 Pro 0813 (Max)",
+   "slug": "deepseek/deepseek-v4-pro-20260813",
    "scores": {
-    "intelligence": 20,
-    "engineering": 28,
-    "finance_and_accounting": 35,
-    "legal": 31
+    "intelligence": 23,
+    "engineering": 30,
+    "finance_and_accounting": 30,
+    "legal": 28
    }
   },
   "qwen3-8-27b": {
@@ -501,6 +501,16 @@
     "engineering": 28,
     "finance_and_accounting": 36,
     "legal": 33
+   }
+  },
+  "inkling-2-mini": {
+   "name": "Inkling 2 Mini",
+   "slug": "thinkingmachines/inkling-2-mini-20261120",
+   "scores": {
+    "intelligence": 20,
+    "engineering": 28,
+    "finance_and_accounting": 35,
+    "legal": 31
    }
   },
   "minimax-m3": {
@@ -613,16 +623,6 @@
     "legal": 18
    }
   },
-  "nemotron-3-5-lightning": {
-   "name": "Nemotron 3.5 Lightning",
-   "slug": "nvidia/nemotron-3.5-lightning-20260807",
-   "scores": {
-    "intelligence": 6,
-    "engineering": 15,
-    "finance_and_accounting": 15,
-    "legal": 14
-   }
-  },
   "command-a-plus-05-2026": {
    "name": "Command A+",
    "slug": "cohere/command-a-plus-05-2026",
@@ -643,14 +643,14 @@
     "legal": 13
    }
   },
-  "gemini-3-1-flash-lite-preview": {
-   "name": "Gemini 3.1 Flash-Lite",
-   "slug": "google/gemini-3.1-flash-lite-preview-20260303",
+  "nemotron-3-5-lightning": {
+   "name": "Nemotron 3.5 Lightning",
+   "slug": "nvidia/nemotron-3.5-lightning-20260807",
    "scores": {
     "intelligence": 6,
     "engineering": 15,
-    "finance_and_accounting": 12,
-    "legal": 15
+    "finance_and_accounting": 15,
+    "legal": 14
    }
   },
   "lfm-3-1-7b": {
@@ -661,6 +661,16 @@
     "engineering": 16,
     "finance_and_accounting": 17,
     "legal": 16
+   }
+  },
+  "gemini-3-1-flash-lite-preview": {
+   "name": "Gemini 3.1 Flash-Lite",
+   "slug": "google/gemini-3.1-flash-lite-preview-20260303",
+   "scores": {
+    "intelligence": 6,
+    "engineering": 15,
+    "finance_and_accounting": 12,
+    "legal": 15
    }
   },
   "mistral-medium-3-5": {
