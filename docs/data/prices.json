@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-08T12:58:35.411Z",
+ "updatedAt": "2026-12-09T14:31:12.525Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.292936,
-   "CNY": 6.679703
+   "SGD": 1.293125,
+   "CNY": 6.684937
   }
  },
  "models": {
@@ -524,8 +524,8 @@
    "model": "qwen-max",
    "input": 1.6,
    "output": 6.4,
-   "cacheRead": null,
-   "source": "https://www.alibabacloud.com/help/en/model-studio/models",
+   "cacheRead": 0.32,
+   "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
    "firstSeen": "2025-11-15",
    "history": [
     {
@@ -533,13 +533,18 @@
      "input": 1.6,
      "output": 6.4,
      "cacheRead": null
+    },
+    {
+     "date": "2026-12-09",
+     "input": 1.6,
+     "output": 6.4,
+     "cacheRead": 0.32
     }
    ],
    "specs": {
     "context": 30720,
     "maxOutput": 8192,
     "caps": [
-     "reasoning",
      "tools"
     ],
     "deprecation": null
@@ -569,7 +574,8 @@
      "tools"
     ],
     "deprecation": null
-   }
+   },
+   "removed": "2026-12-09"
   },
   "dashscope/qwen-turbo": {
    "provider": "dashscope",
@@ -5235,7 +5241,7 @@
      "tools",
      "web"
     ],
-    "deprecation": null
+    "deprecation": "2026-09-10"
    }
   },
   "deepseek/deepseek-v4-flash-vision-exp": {
@@ -5269,7 +5275,7 @@
      "tools",
      "web"
     ],
-    "deprecation": null
+    "deprecation": "2026-09-10"
    }
   },
   "deepseek/deepseek-v4-pro": {
@@ -6007,7 +6013,7 @@
     "context": 1048576,
     "maxOutput": 65536,
     "caps": [],
-    "deprecation": null
+    "deprecation": "2026-12-15"
    }
   },
   "openai/gpt-5.5-cyber": {
@@ -10428,6 +10434,34 @@
      "input": 1.4,
      "output": 4.4,
      "cacheRead": 0.14
+    }
+   ]
+  },
+  "dashscope/qwen3.5-flash": {
+   "provider": "dashscope",
+   "model": "qwen3.5-flash",
+   "input": 0.1,
+   "output": 0.4,
+   "cacheRead": null,
+   "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+   "specs": {
+    "context": 991808,
+    "maxOutput": 65536,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools",
+     "video"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "input": 0.1,
+     "output": 0.4,
+     "cacheRead": null
     }
    ]
   }

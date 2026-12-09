@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08T12:00:32.835Z",
+ "asOf": "2026-12-09T12:00:27.502Z",
  "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
  "sourceUrl": "https://artificialanalysis.ai",
  "models": {
@@ -13,6 +13,16 @@
     "legal": 63
    }
   },
+  "gpt-6-2-astra": {
+   "name": "GPT-6.2 Astra (Max)",
+   "slug": "openai/gpt-6.2-astra-20261117",
+   "scores": {
+    "intelligence": 62,
+    "engineering": 67,
+    "finance_and_accounting": 61,
+    "legal": 59
+   }
+  },
   "gemini-4-neon": {
    "name": "Gemini 4 Neon (Xhigh)",
    "slug": "google/gemini-4-neon-20261118",
@@ -21,16 +31,6 @@
     "engineering": 67,
     "finance_and_accounting": 65,
     "legal": 64
-   }
-  },
-  "gpt-6-2-astra": {
-   "name": "GPT-6.2 Astra (Xhigh)",
-   "slug": "openai/gpt-6.2-astra-20261117",
-   "scores": {
-    "intelligence": 62,
-    "engineering": 67,
-    "finance_and_accounting": 61,
-    "legal": 59
    }
   },
   "gemini-4-carbon": {
@@ -163,16 +163,6 @@
     "legal": 47
    }
   },
-  "claude-opus-5": {
-   "name": "Claude Opus 5 (Max)",
-   "slug": "anthropic/claude-opus-5-20260723",
-   "scores": {
-    "intelligence": 44,
-    "engineering": 51,
-    "finance_and_accounting": 50,
-    "legal": 51
-   }
-  },
   "gpt-6-sol": {
    "name": "GPT-6 Sol (Max)",
    "slug": "openai/gpt-6-sol-20260922",
@@ -181,6 +171,16 @@
     "engineering": 49,
     "finance_and_accounting": 47,
     "legal": 46
+   }
+  },
+  "claude-opus-5": {
+   "name": "Claude Opus 5 (Max)",
+   "slug": "anthropic/claude-opus-5-20260723",
+   "scores": {
+    "intelligence": 44,
+    "engineering": 51,
+    "finance_and_accounting": 50,
+    "legal": 51
    }
   },
   "qwen4-max": {
@@ -403,16 +403,6 @@
     "legal": 33
    }
   },
-  "glm-5-3-flash": {
-   "name": "GLM-5.3-Flash (Max)",
-   "slug": "z-ai/glm-5.3-flash-20260826",
-   "scores": {
-    "intelligence": 28,
-    "engineering": 34,
-    "finance_and_accounting": 39,
-    "legal": 35
-   }
-  },
   "gpt-6-luna": {
    "name": "GPT-6 Luna (Max)",
    "slug": "openai/gpt-6-luna-20260922",
@@ -421,6 +411,16 @@
     "engineering": 33,
     "finance_and_accounting": 34,
     "legal": 32
+   }
+  },
+  "glm-5-3-flash": {
+   "name": "GLM-5.3-Flash (Max)",
+   "slug": "z-ai/glm-5.3-flash-20260826",
+   "scores": {
+    "intelligence": 28,
+    "engineering": 34,
+    "finance_and_accounting": 39,
+    "legal": 35
    }
   },
   "qwen3-8-flash": {
@@ -473,6 +473,16 @@
     "legal": 35
    }
   },
+  "solar-mini-4-5": {
+   "name": "Solar Mini 4.5",
+   "slug": "upstage/solar-mini-4-5-20261125",
+   "scores": {
+    "intelligence": 24,
+    "engineering": 32,
+    "finance_and_accounting": 39,
+    "legal": 33
+   }
+  },
   "gpt-5-6-luna": {
    "name": "GPT-5.6 Luna (Max)",
    "slug": "openai/gpt-5.6-luna-20260709",
@@ -493,16 +503,6 @@
     "legal": 25
    }
   },
-  "ling-3-2-air": {
-   "name": "Ling-3.2-air",
-   "slug": "inclusionai/ling-3.2-air-20261125",
-   "scores": {
-    "intelligence": 23,
-    "engineering": 29,
-    "finance_and_accounting": 37,
-    "legal": 29
-   }
-  },
   "deepseek-v4-pro": {
    "name": "DeepSeek V4 Pro 0813 (Max)",
    "slug": "deepseek/deepseek-v4-pro-20260813",
@@ -511,6 +511,16 @@
     "engineering": 30,
     "finance_and_accounting": 30,
     "legal": 28
+   }
+  },
+  "ling-3-2-air": {
+   "name": "Ling-3.2-air",
+   "slug": "inclusionai/ling-3.2-air-20261125",
+   "scores": {
+    "intelligence": 23,
+    "engineering": 29,
+    "finance_and_accounting": 37,
+    "legal": 29
    }
   },
   "qwen3-8-27b": {

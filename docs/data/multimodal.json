@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T12:58:49.792Z",
+ "updatedAt": "2026-12-09T14:31:29.445Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "notes": {
   "music": {
@@ -3223,9 +3223,39 @@
      }
     }
    ]
+  },
+  "google/gemini-nano-banana-3": {
+   "modality": "image",
+   "vendor": "google",
+   "model": "gemini-nano-banana-3",
+   "native": {
+    "perImage": 0.0336,
+    "perImageToken": 0.00003
+   },
+   "std": 0.0336,
+   "estimate": false,
+   "tier": "light",
+   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-nano-banana-3",
+   "firstSeen": "2026-12-09",
+   "history": [
+    {
+     "date": "2026-12-09",
+     "std": 0.0336,
+     "native": {
+      "perImage": 0.0336,
+      "perImageToken": 0.00003
+     }
+    }
+   ]
   }
  },
  "changes": [
+  {
+   "date": "2026-12-09",
+   "id": "google/gemini-nano-banana-3",
+   "type": "added",
+   "after": 0.0336
+  },
   {
    "date": "2026-12-04",
    "id": "elevenlabs/scribe_v3_live",

@@ -1,5 +1,40 @@
 [
  {
+  "date": "2026-12-09",
+  "id": "dashscope/qwen3.5-flash",
+  "type": "added",
+  "after": {
+   "input": 0.1,
+   "output": 0.4,
+   "cacheRead": null
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "id": "dashscope/qwen-max",
+  "type": "changed",
+  "before": {
+   "input": 1.6,
+   "output": 6.4,
+   "cacheRead": null
+  },
+  "after": {
+   "input": 1.6,
+   "output": 6.4,
+   "cacheRead": 0.32
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "id": "dashscope/qwen-plus",
+  "type": "removed",
+  "before": {
+   "input": 0.4,
+   "output": 1.2,
+   "cacheRead": null
+  }
+ },
+ {
   "date": "2026-12-03",
   "id": "gemini/gemini-2.5-pro",
   "type": "changed",
