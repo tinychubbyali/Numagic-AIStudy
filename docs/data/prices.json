@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-10T16:36:42.645Z",
+ "updatedAt": "2026-12-11T17:52:20.682Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.292516,
-   "CNY": 6.68555
+   "SGD": 1.294547,
+   "CNY": 6.688236
   }
  },
  "models": {
@@ -5540,7 +5540,7 @@
      "audio",
      "video"
     ],
-    "deprecation": "2026-12-03"
+    "deprecation": "2026-12-10"
    }
   },
   "xai/grok-4.20": {

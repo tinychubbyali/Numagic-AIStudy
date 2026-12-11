@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T16:36:58.352Z",
+ "updatedAt": "2026-12-11T17:52:40.995Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "notes": {
   "music": {
@@ -3247,9 +3247,65 @@
      }
     }
    ]
+  },
+  "google/gemini-transcribe-1": {
+   "modality": "stt",
+   "vendor": "google",
+   "model": "gemini-transcribe-1",
+   "native": {
+    "perAudioToken": 0.00000125
+   },
+   "std": 0.144,
+   "estimate": true,
+   "tier": "flagship",
+   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+   "firstSeen": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "std": 0.144,
+     "native": {
+      "perAudioToken": 0.00000125
+     }
+    }
+   ]
+  },
+  "google/gemini-transcribe-live-1": {
+   "modality": "stt",
+   "vendor": "google",
+   "model": "gemini-transcribe-live-1",
+   "native": {
+    "perAudioToken": 0.0000025
+   },
+   "std": 0.288,
+   "estimate": true,
+   "tier": "flagship",
+   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-live-1",
+   "firstSeen": "2026-12-11",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "std": 0.288,
+     "native": {
+      "perAudioToken": 0.0000025
+     }
+    }
+   ]
   }
  },
  "changes": [
+  {
+   "date": "2026-12-11",
+   "id": "google/gemini-transcribe-1",
+   "type": "added",
+   "after": 0.144
+  },
+  {
+   "date": "2026-12-11",
+   "id": "google/gemini-transcribe-live-1",
+   "type": "added",
+   "after": 0.288
+  },
   {
    "date": "2026-12-09",
    "id": "google/gemini-nano-banana-3",
