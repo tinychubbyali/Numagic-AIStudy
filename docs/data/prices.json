@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-11T17:52:20.682Z",
+ "updatedAt": "2026-12-12T16:42:39.897Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.294547,
-   "CNY": 6.688236
+   "SGD": 1.296541,
+   "CNY": 6.692041
   }
  },
  "models": {
@@ -547,7 +547,7 @@
     "caps": [
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2027-03-01"
    }
   },
   "dashscope/qwen-plus": {
@@ -600,7 +600,7 @@
      "reasoning",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-10"
    }
   },
   "dashscope/qwen-turbo-latest": {
@@ -626,7 +626,7 @@
      "reasoning",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-05-13"
    }
   },
   "dashscope/qwen3-next-80b-a3b-instruct": {
@@ -651,7 +651,7 @@
     "caps": [
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-10"
    }
   },
   "dashscope/qwen3-next-80b-a3b-thinking": {
@@ -677,7 +677,7 @@
      "reasoning",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-10"
    }
   },
   "dashscope/qwen3-vl-235b-a22b-instruct": {
@@ -703,7 +703,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-10"
    }
   },
   "dashscope/qwen3-vl-235b-a22b-thinking": {
@@ -730,7 +730,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-10"
    }
   },
   "dashscope/qwen3-vl-32b-instruct": {
@@ -756,7 +756,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-10"
    }
   },
   "dashscope/qwen3-vl-32b-thinking": {
@@ -783,7 +783,7 @@
      "vision",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-10"
    }
   },
   "dashscope/qwen3.7-max": {
@@ -921,7 +921,7 @@
      "reasoning",
      "tools"
     ],
-    "deprecation": null
+    "deprecation": "2026-10-10"
    }
   },
   "deepseek/deepseek-coder": {
@@ -10453,7 +10453,7 @@
      "tools",
      "video"
     ],
-    "deprecation": null
+    "deprecation": "2027-03-01"
    },
    "firstSeen": "2026-12-09",
    "history": [
@@ -10462,6 +10462,65 @@
      "input": 0.1,
      "output": 0.4,
      "cacheRead": null
+    }
+   ]
+  },
+  "zai/glm-5.4": {
+   "provider": "zai",
+   "model": "glm-5.4",
+   "input": 1.4,
+   "output": 4.4,
+   "cacheRead": 0.26,
+   "source": "https://docs.z.ai/guides/overview/pricing",
+   "specs": {
+    "context": 1000000,
+    "maxOutput": 128000,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools",
+     "video"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "input": 1.4,
+     "output": 4.4,
+     "cacheRead": 0.26
+    }
+   ]
+  },
+  "openai/gpt-6.3-astra": {
+   "provider": "openai",
+   "model": "gpt-6.3-astra",
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.4,
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "specs": {
+    "context": 922000,
+    "maxOutput": 128000,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools",
+     "web",
+     "computer",
+     "pdf",
+     "audio"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-12",
+   "history": [
+    {
+     "date": "2026-12-12",
+     "input": 8,
+     "output": 40,
+     "cacheRead": 0.4
     }
    ]
   }

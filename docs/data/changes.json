@@ -1,5 +1,25 @@
 [
  {
+  "date": "2026-12-12",
+  "id": "zai/glm-5.4",
+  "type": "added",
+  "after": {
+   "input": 1.4,
+   "output": 4.4,
+   "cacheRead": 0.26
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "id": "openai/gpt-6.3-astra",
+  "type": "added",
+  "after": {
+   "input": 8,
+   "output": 40,
+   "cacheRead": 0.4
+  }
+ },
+ {
   "date": "2026-12-09",
   "id": "dashscope/qwen3.5-flash",
   "type": "added",
