@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:04:13.012Z",
+ "updatedAt": "2026-12-15T21:25:12.200Z",
  "layers": [
   {
    "id": "compute",
@@ -55,7 +55,7 @@
   }
  ],
  "usageTop": {
-  "asOf": "2026-12-14T17:04:12.116Z",
+  "asOf": "2026-12-15T21:25:11.289Z",
   "week": "2026-12-07",
   "rows": [
    {
@@ -241,10 +241,6 @@
    "source": "SEC EDGAR（汇总计算）",
    "sourceUrl": null,
    "points": [
-    {
-     "date": "2023Q4",
-     "value": 44014000000
-    },
     {
      "date": "2024Q1",
      "value": 45963000000
@@ -542,10 +538,6 @@
    "sourceUrl": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001341439&type=10-Q",
    "points": [
     {
-     "date": "2023-11-30",
-     "value": 1080000000
-    },
-    {
      "date": "2024-02-29",
      "value": 1674000000
     },
@@ -588,6 +580,10 @@
     {
      "date": "2026-08-31",
      "value": 28499000000
+    },
+    {
+     "date": "2026-11-30",
+     "value": 30825000000
     }
    ]
   },
@@ -601,10 +597,6 @@
    "source": "Alpha Vantage",
    "sourceUrl": "https://www.alphavantage.co/",
    "points": [
-    {
-     "date": "2024-12-20",
-     "value": 134.7
-    },
     {
      "date": "2024-12-27",
      "value": 137.01
@@ -1016,6 +1008,10 @@
     {
      "date": "2026-12-11",
      "value": 127.53
+    },
+    {
+     "date": "2026-12-15",
+     "value": 119.22
     }
    ]
   },
@@ -1029,10 +1025,6 @@
    "source": "Alpha Vantage",
    "sourceUrl": "https://www.alphavantage.co/",
    "points": [
-    {
-     "date": "2024-12-20",
-     "value": 197.21
-    },
     {
      "date": "2024-12-27",
      "value": 201.63
@@ -1444,6 +1436,10 @@
     {
      "date": "2026-12-11",
      "value": 330.97
+    },
+    {
+     "date": "2026-12-15",
+     "value": 317.41
     }
    ]
   },
@@ -1457,10 +1453,6 @@
    "source": "Alpha Vantage",
    "sourceUrl": "https://www.alphavantage.co/",
    "points": [
-    {
-     "date": "2024-12-20",
-     "value": 220.79
-    },
     {
      "date": "2024-12-27",
      "value": 241.75
@@ -1872,6 +1864,10 @@
     {
      "date": "2026-12-11",
      "value": 350.8
+    },
+    {
+     "date": "2026-12-15",
+     "value": 349.95
     }
    ]
   },
@@ -1885,10 +1881,6 @@
    "source": "Alpha Vantage",
    "sourceUrl": "https://www.alphavantage.co/",
    "points": [
-    {
-     "date": "2024-12-20",
-     "value": 242.71
-    },
     {
      "date": "2024-12-27",
      "value": 248.4
@@ -2300,6 +2292,10 @@
     {
      "date": "2026-12-11",
      "value": 427.03
+    },
+    {
+     "date": "2026-12-15",
+     "value": 409.58
     }
    ]
   },
@@ -2313,10 +2309,6 @@
    "source": "OpenRouter（CC BY 4.0）",
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
-    {
-     "date": "2025-12-15",
-     "value": 5840500610903
-    },
     {
      "date": "2025-12-22",
      "value": 5664949208500
@@ -2535,10 +2527,6 @@
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
     {
-     "date": "2025-12-15",
-     "value": 3095916464512
-    },
-    {
      "date": "2025-12-22",
      "value": 2744218422383
     },
@@ -2755,10 +2743,6 @@
    "source": "OpenRouter（CC BY 4.0）",
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
-    {
-     "date": "2025-12-15",
-     "value": 919413563539
-    },
     {
      "date": "2025-12-22",
      "value": 1284476430067
@@ -2977,10 +2961,6 @@
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
     {
-     "date": "2025-12-15",
-     "value": 432434010148
-    },
-    {
      "date": "2025-12-22",
      "value": 358255026618
     },
@@ -3198,10 +3178,6 @@
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
     {
-     "date": "2025-12-15",
-     "value": 42236627412
-    },
-    {
      "date": "2025-12-22",
      "value": 24553629831
     },
@@ -3418,10 +3394,6 @@
    "source": "OpenRouter（CC BY 4.0）",
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
-    {
-     "date": "2025-12-15",
-     "value": 756609637963
-    },
     {
      "date": "2025-12-22",
      "value": 734330708206
@@ -5218,6 +5190,10 @@
     {
      "date": "2026-12-14",
      "value": 2.15
+    },
+    {
+     "date": "2026-12-15",
+     "value": 2.15
     }
    ]
   },
@@ -6810,6 +6786,10 @@
     },
     {
      "date": "2026-12-14",
+     "value": 1
+    },
+    {
+     "date": "2026-12-15",
      "value": 1
     }
    ]
@@ -8416,6 +8396,10 @@
     {
      "date": "2026-12-14",
      "value": 0.9437
+    },
+    {
+     "date": "2026-12-15",
+     "value": 0.8375
     }
    ]
   },
@@ -10008,6 +9992,10 @@
     },
     {
      "date": "2026-12-14",
+     "value": 1.25
+    },
+    {
+     "date": "2026-12-15",
      "value": 1.25
     }
    ]

@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-14T17:03:39.606Z",
+ "updatedAt": "2026-12-15T21:24:42.264Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.296539,
-   "CNY": 6.687954
+   "SGD": 1.298935,
+   "CNY": 6.701737
   }
  },
  "models": {
@@ -10521,6 +10521,31 @@
      "input": 8,
      "output": 40,
      "cacheRead": 0.4
+    }
+   ]
+  },
+  "gemini/lyria-4": {
+   "provider": "gemini",
+   "model": "lyria-4",
+   "input": 0,
+   "output": 0,
+   "cacheRead": null,
+   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "specs": {
+    "context": 1048576,
+    "maxOutput": 65536,
+    "caps": [
+     "audio"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-15",
+   "history": [
+    {
+     "date": "2026-12-15",
+     "input": 0,
+     "output": 0,
+     "cacheRead": null
     }
    ]
   }

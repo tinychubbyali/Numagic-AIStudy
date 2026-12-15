@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:04:03.256Z",
+ "updatedAt": "2026-12-15T21:25:02.976Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "notes": {
   "music": {
@@ -3258,7 +3258,7 @@
    "std": 0.144,
    "estimate": true,
    "tier": "flagship",
-   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-1",
+   "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
    "firstSeen": "2026-12-11",
    "history": [
     {
@@ -3280,7 +3280,7 @@
    "std": 0.288,
    "estimate": true,
    "tier": "flagship",
-   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-transcribe-live-1",
+   "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
    "firstSeen": "2026-12-11",
    "history": [
     {
@@ -3291,9 +3291,37 @@
      }
     }
    ]
+  },
+  "google/lyria-4": {
+   "modality": "music",
+   "vendor": "google",
+   "model": "lyria-4",
+   "native": {
+    "perTrack": 0.1
+   },
+   "std": 0.1,
+   "estimate": false,
+   "tier": "flagship",
+   "source": "https://ai.google.dev/gemini-api/docs/pricing",
+   "firstSeen": "2026-12-15",
+   "history": [
+    {
+     "date": "2026-12-15",
+     "std": 0.1,
+     "native": {
+      "perTrack": 0.1
+     }
+    }
+   ]
   }
  },
  "changes": [
+  {
+   "date": "2026-12-15",
+   "id": "google/lyria-4",
+   "type": "added",
+   "after": 0.1
+  },
   {
    "date": "2026-12-11",
    "id": "google/gemini-transcribe-1",

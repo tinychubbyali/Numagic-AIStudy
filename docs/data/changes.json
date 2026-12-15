@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-15",
+  "id": "gemini/lyria-4",
+  "type": "added",
+  "after": {
+   "input": 0,
+   "output": 0,
+   "cacheRead": null
+  }
+ },
+ {
   "date": "2026-12-12",
   "id": "zai/glm-5.4",
   "type": "added",
