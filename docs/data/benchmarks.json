@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16T00:00:30.163Z",
+ "asOf": "2026-12-17T00:00:37.191Z",
  "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
  "sourceUrl": "https://artificialanalysis.ai",
  "models": {
@@ -23,16 +23,6 @@
     "legal": 59
    }
   },
-  "gpt-6-2-astra": {
-   "name": "GPT-6.2 Astra (Max)",
-   "slug": "openai/gpt-6.2-astra-20261117",
-   "scores": {
-    "intelligence": 62,
-    "engineering": 67,
-    "finance_and_accounting": 61,
-    "legal": 59
-   }
-  },
   "gemini-4-neon": {
    "name": "Gemini 4 Neon (Xhigh)",
    "slug": "google/gemini-4-neon-20261118",
@@ -41,6 +31,16 @@
     "engineering": 67,
     "finance_and_accounting": 65,
     "legal": 64
+   }
+  },
+  "gpt-6-2-astra": {
+   "name": "GPT-6.2 Astra (Xhigh)",
+   "slug": "openai/gpt-6.2-astra-20261117",
+   "scores": {
+    "intelligence": 62,
+    "engineering": 67,
+    "finance_and_accounting": 61,
+    "legal": 59
    }
   },
   "gemini-4-carbon": {
@@ -220,6 +220,16 @@
     "intelligence": 41,
     "engineering": 45,
     "finance_and_accounting": 45,
+    "legal": 40
+   }
+  },
+  "muse-ember-1-1": {
+   "name": "Muse Ember 1.1 (Max)",
+   "slug": "meta/muse-ember-1.1-20261208",
+   "scores": {
+    "intelligence": 41,
+    "engineering": 46,
+    "finance_and_accounting": 47,
     "legal": 40
    }
   },
@@ -583,16 +593,6 @@
     "legal": 28
    }
   },
-  "nemotron-3-5-super-vl": {
-   "name": "Nemotron 3.5 Super VL",
-   "slug": "nvidia/nemotron-3.5-super-vl-20261015",
-   "scores": {
-    "intelligence": 14,
-    "engineering": 23,
-    "finance_and_accounting": 27,
-    "legal": 25
-   }
-  },
   "solar-pro4": {
    "name": "Solar Pro 4",
    "slug": "upstage/solar-pro4-20260810",
@@ -600,6 +600,16 @@
     "intelligence": 14,
     "engineering": 24,
     "finance_and_accounting": 28,
+    "legal": 25
+   }
+  },
+  "nemotron-3-5-super-vl": {
+   "name": "Nemotron 3.5 Super VL",
+   "slug": "nvidia/nemotron-3.5-super-vl-20261015",
+   "scores": {
+    "intelligence": 14,
+    "engineering": 23,
+    "finance_and_accounting": 27,
     "legal": 25
    }
   },

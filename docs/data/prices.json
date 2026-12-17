@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-16T13:18:38.933Z",
+ "updatedAt": "2026-12-17T08:13:26.529Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.300123,
-   "CNY": 6.707307
+   "SGD": 1.303402,
+   "CNY": 6.711881
   }
  },
  "models": {
@@ -2232,7 +2232,7 @@
      "web",
      "pdf"
     ],
-    "deprecation": null
+    "deprecation": "2026-07-23"
    }
   },
   "openai/gpt-4o-search-preview": {
@@ -2260,7 +2260,7 @@
      "web",
      "pdf"
     ],
-    "deprecation": null
+    "deprecation": "2026-07-23"
    }
   },
   "openai/gpt-5": {
