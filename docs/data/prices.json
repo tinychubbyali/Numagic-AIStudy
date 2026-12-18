@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-17T08:13:26.529Z",
+ "updatedAt": "2026-12-18T07:54:33.598Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.303402,
-   "CNY": 6.711881
+   "SGD": 1.301914,
+   "CNY": 6.713024
   }
  },
  "models": {
@@ -1660,7 +1660,7 @@
     "context": 8192,
     "maxOutput": 16384,
     "caps": [],
-    "deprecation": "2026-12-18"
+    "deprecation": "2027-01-30"
    }
   },
   "gemini/gemini-gemma-2-27b-it": {
@@ -10510,7 +10510,8 @@
      "web",
      "computer",
      "pdf",
-     "audio"
+     "audio",
+     "video"
     ],
     "deprecation": null
    },
@@ -10546,6 +10547,114 @@
      "input": 0,
      "output": 0,
      "cacheRead": null
+    }
+   ]
+  },
+  "mistral/mistral-5-flash": {
+   "provider": "mistral",
+   "model": "mistral-5-flash",
+   "input": 0.21,
+   "output": 0.6,
+   "cacheRead": 0.025,
+   "source": "https://docs.mistral.ai/models/mistral-5-flash",
+   "specs": {
+    "context": 1048576,
+    "maxOutput": 256000,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "input": 0.21,
+     "output": 0.6,
+     "cacheRead": 0.025
+    }
+   ]
+  },
+  "mistral/mistral-5-0-flash": {
+   "provider": "mistral",
+   "model": "mistral-5-0-flash",
+   "input": 0.21,
+   "output": 0.6,
+   "cacheRead": 0.025,
+   "source": "https://docs.mistral.ai/models/mistral-5-flash",
+   "specs": {
+    "context": 1048576,
+    "maxOutput": 256000,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "input": 0.21,
+     "output": 0.6,
+     "cacheRead": 0.025
+    }
+   ]
+  },
+  "mistral/mistral-5-nano": {
+   "provider": "mistral",
+   "model": "mistral-5-nano",
+   "input": 0.105,
+   "output": 0.3,
+   "cacheRead": 0.0125,
+   "source": "https://docs.mistral.ai/models/mistral-5-nano",
+   "specs": {
+    "context": 1048576,
+    "maxOutput": 256000,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "input": 0.105,
+     "output": 0.3,
+     "cacheRead": 0.0125
+    }
+   ]
+  },
+  "mistral/mistral-5-0-nano": {
+   "provider": "mistral",
+   "model": "mistral-5-0-nano",
+   "input": 0.105,
+   "output": 0.3,
+   "cacheRead": 0.0125,
+   "source": "https://docs.mistral.ai/models/mistral-5-nano",
+   "specs": {
+    "context": 1048576,
+    "maxOutput": 256000,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-18",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "input": 0.105,
+     "output": 0.3,
+     "cacheRead": 0.0125
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17T00:00:37.191Z",
+ "asOf": "2026-12-18T00:00:27.247Z",
  "citation": "Source: Artificial Analysis (artificialanalysis.ai) via OpenRouter (openrouter.ai/rankings).",
  "sourceUrl": "https://artificialanalysis.ai",
  "models": {
@@ -233,6 +233,16 @@
     "legal": 40
    }
   },
+  "mistral-5-flash": {
+   "name": "Mistral 5 Flash (Max)",
+   "slug": "mistralai/mistral-5-flash-20261217",
+   "scores": {
+    "intelligence": 40,
+    "engineering": 45,
+    "finance_and_accounting": 48,
+    "legal": 44
+   }
+  },
   "step-5": {
    "name": "Step 5",
    "slug": "stepfun/step-5-20261130",
@@ -271,6 +281,16 @@
     "engineering": 44,
     "finance_and_accounting": 49,
     "legal": 45
+   }
+  },
+  "mistral-5-nano": {
+   "name": "Mistral 5 Nano (Max)",
+   "slug": "mistralai/mistral-5-nano-20261217",
+   "scores": {
+    "intelligence": 36,
+    "engineering": 41,
+    "finance_and_accounting": 46,
+    "legal": 39
    }
   },
   "muse-ember": {
@@ -363,16 +383,6 @@
     "legal": 42
    }
   },
-  "ernie-5-5-flash-preview": {
-   "name": "ERNIE 5.5 Flash Preview",
-   "slug": "baidu/ernie-5.5-flash-preview-20261110",
-   "scores": {
-    "intelligence": 31,
-    "engineering": 36,
-    "finance_and_accounting": 43,
-    "legal": 38
-   }
-  },
   "gemini-3-8-flash": {
    "name": "Gemini 3.8 Flash (High)",
    "slug": "google/gemini-3.8-flash-20260902",
@@ -381,6 +391,16 @@
     "engineering": 39,
     "finance_and_accounting": 42,
     "legal": 42
+   }
+  },
+  "ernie-5-5-flash-preview": {
+   "name": "ERNIE 5.5 Flash Preview",
+   "slug": "baidu/ernie-5.5-flash-preview-20261110",
+   "scores": {
+    "intelligence": 31,
+    "engineering": 36,
+    "finance_and_accounting": 43,
+    "legal": 38
    }
   },
   "ling-3-1-flash": {
@@ -423,6 +443,16 @@
     "legal": 33
    }
   },
+  "glm-5-3-flash": {
+   "name": "GLM-5.3-Flash (Max)",
+   "slug": "z-ai/glm-5.3-flash-20260826",
+   "scores": {
+    "intelligence": 28,
+    "engineering": 34,
+    "finance_and_accounting": 39,
+    "legal": 35
+   }
+  },
   "gpt-6-luna": {
    "name": "GPT-6 Luna (Max)",
    "slug": "openai/gpt-6-luna-20260922",
@@ -439,16 +469,6 @@
    "scores": {
     "intelligence": 28,
     "engineering": 33,
-    "finance_and_accounting": 39,
-    "legal": 35
-   }
-  },
-  "glm-5-3-flash": {
-   "name": "GLM-5.3-Flash (Max)",
-   "slug": "z-ai/glm-5.3-flash-20260826",
-   "scores": {
-    "intelligence": 28,
-    "engineering": 34,
     "finance_and_accounting": 39,
     "legal": 35
    }

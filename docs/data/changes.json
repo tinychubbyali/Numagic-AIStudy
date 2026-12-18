@@ -1,5 +1,45 @@
 [
  {
+  "date": "2026-12-18",
+  "id": "mistral/mistral-5-flash",
+  "type": "added",
+  "after": {
+   "input": 0.21,
+   "output": 0.6,
+   "cacheRead": 0.025
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "id": "mistral/mistral-5-0-flash",
+  "type": "added",
+  "after": {
+   "input": 0.21,
+   "output": 0.6,
+   "cacheRead": 0.025
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "id": "mistral/mistral-5-nano",
+  "type": "added",
+  "after": {
+   "input": 0.105,
+   "output": 0.3,
+   "cacheRead": 0.0125
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "id": "mistral/mistral-5-0-nano",
+  "type": "added",
+  "after": {
+   "input": 0.105,
+   "output": 0.3,
+   "cacheRead": 0.0125
+  }
+ },
+ {
   "date": "2026-12-15",
   "id": "gemini/lyria-4",
   "type": "added",
