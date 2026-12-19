@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-18T07:54:33.598Z",
+ "updatedAt": "2026-12-19T07:37:22.457Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.301914,
-   "CNY": 6.713024
+   "SGD": 1.30217,
+   "CNY": 6.71033
   }
  },
  "models": {
@@ -10655,6 +10655,70 @@
      "input": 0.105,
      "output": 0.3,
      "cacheRead": 0.0125
+    }
+   ]
+  },
+  "gemini/gemini-helium": {
+   "provider": "gemini",
+   "model": "gemini-helium",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.075,
+   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+   "specs": {
+    "context": 1048576,
+    "maxOutput": 1048576,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools",
+     "web",
+     "computer",
+     "pdf",
+     "audio",
+     "video"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-19",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.075
+    }
+   ]
+  },
+  "gemini/gemini-4-helium-eap": {
+   "provider": "gemini",
+   "model": "gemini-4-helium-eap",
+   "input": 1.5,
+   "output": 7.5,
+   "cacheRead": 0.075,
+   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+   "specs": {
+    "context": 1048576,
+    "maxOutput": 1048576,
+    "caps": [
+     "reasoning",
+     "vision",
+     "tools",
+     "web",
+     "computer",
+     "pdf",
+     "audio",
+     "video"
+    ],
+    "deprecation": null
+   },
+   "firstSeen": "2026-12-19",
+   "history": [
+    {
+     "date": "2026-12-19",
+     "input": 1.5,
+     "output": 7.5,
+     "cacheRead": 0.075
     }
    ]
   }
