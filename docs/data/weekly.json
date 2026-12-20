@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T07:37:47.871Z",
+ "updatedAt": "2026-12-20T07:49:16.389Z",
  "weeks": [
   "2025-11-10",
   "2025-11-17",
@@ -60,7 +60,7 @@
   "2026-12-07",
   "2026-12-14"
  ],
- "partialLast": true,
+ "partialLast": false,
  "backfill": {
   "text": null,
   "mm": null

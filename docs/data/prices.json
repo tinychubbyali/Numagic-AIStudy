@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-19T07:37:22.457Z",
+ "updatedAt": "2026-12-20T07:46:51.654Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "fx": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "source": "https://open.er-api.com",
   "rates": {
-   "SGD": 1.30217,
-   "CNY": 6.71033
+   "SGD": 1.302157,
+   "CNY": 6.713517
   }
  },
  "models": {
