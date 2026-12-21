@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T07:49:16.149Z",
+ "updatedAt": "2026-12-21T08:37:51.820Z",
  "layers": [
   {
    "id": "compute",
@@ -55,57 +55,57 @@
   }
  ],
  "usageTop": {
-  "asOf": "2026-12-20T07:49:15.544Z",
-  "week": "2026-12-07",
+  "asOf": "2026-12-21T08:37:51.077Z",
+  "week": "2026-12-14",
   "rows": [
    {
     "slug": "deepseek/deepseek-v4.1-flash",
-    "tokens": 96289521179695,
-    "segment": "china"
-   },
-   {
-    "slug": "z-ai/glm-5.3-flash",
-    "tokens": 14724600575980,
+    "tokens": 172399258213322,
     "segment": "china"
    },
    {
     "slug": "meta/muse-ember-1.1",
-    "tokens": 14482527825930,
+    "tokens": 13240575839603,
     "segment": "frontier"
    },
    {
-    "slug": "anthropic/claude-opus-5.5",
-    "tokens": 11561382734496,
-    "segment": "frontier"
-   },
-   {
-    "slug": "moonshotai/kimi-k3.1-pro",
-    "tokens": 8423079379689,
+    "slug": "z-ai/glm-5.3-flash",
+    "tokens": 9172379576559,
     "segment": "china"
    },
    {
+    "slug": "anthropic/claude-opus-5.5",
+    "tokens": 8905872273515,
+    "segment": "frontier"
+   },
+   {
     "slug": "openai/gpt-6-luna",
-    "tokens": 8399208425234,
+    "tokens": 8418045643378,
     "segment": "frontier"
    },
    {
     "slug": "tencent/hy4-flash",
-    "tokens": 7196255216770,
+    "tokens": 6344803134725,
     "segment": "china"
    },
    {
-    "slug": "minimax/minimax-m3.1-flash",
-    "tokens": 4233304082155,
+    "slug": "moonshotai/kimi-k3.1-pro",
+    "tokens": 4820277972883,
     "segment": "china"
    },
    {
-    "slug": "amazon/ergo-1.0",
-    "tokens": 3853879589390,
+    "slug": "upstage/solar-mini-4-5",
+    "tokens": 4472173112387,
+    "segment": "frontier"
+   },
+   {
+    "slug": "typesafe/jev-1.13",
+    "tokens": 4247423007314,
     "segment": "frontier"
    },
    {
     "slug": "deepseek/deepseek-v4-flash",
-    "tokens": 3779724607036,
+    "tokens": 3763962724457,
     "segment": "china"
    }
   ]
@@ -2512,6 +2512,10 @@
     {
      "date": "2026-12-07",
      "value": 252604951779975
+    },
+    {
+     "date": "2026-12-14",
+     "value": 312730475466539
     }
    ]
   },
@@ -2729,6 +2733,10 @@
     {
      "date": "2026-12-07",
      "value": 78682973620347
+    },
+    {
+     "date": "2026-12-14",
+     "value": 74077671472034
     }
    ]
   },
@@ -2946,6 +2954,10 @@
     {
      "date": "2026-12-07",
      "value": 150079956390174
+    },
+    {
+     "date": "2026-12-14",
+     "value": 213755130450705
     }
    ]
   },
@@ -3163,6 +3175,10 @@
     {
      "date": "2026-12-07",
      "value": 5033758999382
+    },
+    {
+     "date": "2026-12-14",
+     "value": 3581945877931
     }
    ]
   },
@@ -3380,6 +3396,10 @@
     {
      "date": "2026-12-07",
      "value": 2294101700196
+    },
+    {
+     "date": "2026-12-14",
+     "value": 3668698912277
     }
    ]
   },
@@ -3596,6 +3616,10 @@
     },
     {
      "date": "2026-12-07",
+     "value": 0
+    },
+    {
+     "date": "2026-12-14",
      "value": 0
     }
    ]
@@ -5214,6 +5238,10 @@
     {
      "date": "2026-12-20",
      "value": 2.15
+    },
+    {
+     "date": "2026-12-21",
+     "value": 2.15
     }
    ]
   },
@@ -6830,6 +6858,10 @@
     },
     {
      "date": "2026-12-20",
+     "value": 1
+    },
+    {
+     "date": "2026-12-21",
      "value": 1
     }
    ]
@@ -8460,6 +8492,10 @@
     {
      "date": "2026-12-20",
      "value": 0.8375
+    },
+    {
+     "date": "2026-12-21",
+     "value": 0.8375
     }
    ]
   },
@@ -10076,6 +10112,10 @@
     },
     {
      "date": "2026-12-20",
+     "value": 1.25
+    },
+    {
+     "date": "2026-12-21",
      "value": 1.25
     }
    ]
