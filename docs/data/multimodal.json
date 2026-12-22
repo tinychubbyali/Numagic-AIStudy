@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:37:41.588Z",
+ "updatedAt": "2026-12-22T08:41:11.466Z",
  "source": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
  "notes": {
   "music": {
@@ -3313,9 +3313,121 @@
      }
     }
    ]
+  },
+  "mistral/voxtral-mini-transcribe-3-1": {
+   "modality": "stt",
+   "vendor": "mistral",
+   "model": "voxtral-mini-transcribe-3-1",
+   "native": {
+    "perSecond": 0.0000583333
+   },
+   "std": 0.21,
+   "estimate": false,
+   "tier": "light",
+   "source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-3-1",
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "std": 0.21,
+     "native": {
+      "perSecond": 0.0000583333
+     }
+    }
+   ]
+  },
+  "mistral/voxtral-mini-transcribe-realtime-3-1": {
+   "modality": "stt",
+   "vendor": "mistral",
+   "model": "voxtral-mini-transcribe-realtime-3-1",
+   "native": {
+    "perSecond": 0.000133333
+   },
+   "std": 0.479999,
+   "estimate": false,
+   "tier": "light",
+   "source": "https://docs.mistral.ai/models/voxtral-mini-transcribe-realtime-3-1",
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "std": 0.479999,
+     "native": {
+      "perSecond": 0.000133333
+     }
+    }
+   ]
+  },
+  "mistral/voxtral-small-transcribe-3-1": {
+   "modality": "stt",
+   "vendor": "mistral",
+   "model": "voxtral-small-transcribe-3-1",
+   "native": {
+    "perSecond": 0.0000666667
+   },
+   "std": 0.24,
+   "estimate": false,
+   "tier": "flagship",
+   "source": "https://docs.mistral.ai/models/voxtral-small-transcribe-3-1",
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "std": 0.24,
+     "native": {
+      "perSecond": 0.0000666667
+     }
+    }
+   ]
+  },
+  "mistral/voxtral-mini-tts-3-1": {
+   "modality": "tts",
+   "vendor": "mistral",
+   "model": "voxtral-mini-tts-3-1",
+   "native": {
+    "perChar": 0.000013
+   },
+   "std": 0.0117,
+   "estimate": false,
+   "tier": "light",
+   "source": "https://docs.mistral.ai/models/voxtral-mini-tts-3-1",
+   "firstSeen": "2026-12-22",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "std": 0.0117,
+     "native": {
+      "perChar": 0.000013
+     }
+    }
+   ]
   }
  },
  "changes": [
+  {
+   "date": "2026-12-22",
+   "id": "mistral/voxtral-mini-transcribe-3-1",
+   "type": "added",
+   "after": 0.21
+  },
+  {
+   "date": "2026-12-22",
+   "id": "mistral/voxtral-mini-transcribe-realtime-3-1",
+   "type": "added",
+   "after": 0.479999
+  },
+  {
+   "date": "2026-12-22",
+   "id": "mistral/voxtral-small-transcribe-3-1",
+   "type": "added",
+   "after": 0.24
+  },
+  {
+   "date": "2026-12-22",
+   "id": "mistral/voxtral-mini-tts-3-1",
+   "type": "added",
+   "after": 0.0117
+  },
   {
    "date": "2026-12-15",
    "id": "google/lyria-4",

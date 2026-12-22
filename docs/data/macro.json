@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T08:37:51.820Z",
+ "updatedAt": "2026-12-22T08:41:19.902Z",
  "layers": [
   {
    "id": "compute",
@@ -55,7 +55,7 @@
   }
  ],
  "usageTop": {
-  "asOf": "2026-12-21T08:37:51.077Z",
+  "asOf": "2026-12-22T08:41:19.334Z",
   "week": "2026-12-14",
   "rows": [
    {
@@ -598,10 +598,6 @@
    "sourceUrl": "https://www.alphavantage.co/",
    "points": [
     {
-     "date": "2024-12-27",
-     "value": 137.01
-    },
-    {
      "date": "2025-01-03",
      "value": 144.47
     },
@@ -1012,6 +1008,10 @@
     {
      "date": "2026-12-18",
      "value": 141.22
+    },
+    {
+     "date": "2026-12-21",
+     "value": 141.44
     }
    ]
   },
@@ -1025,10 +1025,6 @@
    "source": "Alpha Vantage",
    "sourceUrl": "https://www.alphavantage.co/",
    "points": [
-    {
-     "date": "2024-12-27",
-     "value": 201.63
-    },
     {
      "date": "2025-01-03",
      "value": 208.61
@@ -1440,6 +1436,10 @@
     {
      "date": "2026-12-18",
      "value": 355.06
+    },
+    {
+     "date": "2026-12-21",
+     "value": 358.04
     }
    ]
   },
@@ -1453,10 +1453,6 @@
    "source": "Alpha Vantage",
    "sourceUrl": "https://www.alphavantage.co/",
    "points": [
-    {
-     "date": "2024-12-27",
-     "value": 241.75
-    },
     {
      "date": "2025-01-03",
      "value": 232.55
@@ -1868,6 +1864,10 @@
     {
      "date": "2026-12-18",
      "value": 391.05
+    },
+    {
+     "date": "2026-12-21",
+     "value": 399.79
     }
    ]
   },
@@ -1881,10 +1881,6 @@
    "source": "Alpha Vantage",
    "sourceUrl": "https://www.alphavantage.co/",
    "points": [
-    {
-     "date": "2024-12-27",
-     "value": 248.4
-    },
     {
      "date": "2025-01-03",
      "value": 251.88
@@ -2296,6 +2292,10 @@
     {
      "date": "2026-12-18",
      "value": 470.61
+    },
+    {
+     "date": "2026-12-21",
+     "value": 465.93
     }
    ]
   },
@@ -2309,10 +2309,6 @@
    "source": "OpenRouter（CC BY 4.0）",
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
-    {
-     "date": "2025-12-22",
-     "value": 5664949208500
-    },
     {
      "date": "2025-12-29",
      "value": 5566541388683
@@ -2515,7 +2511,7 @@
     },
     {
      "date": "2026-12-14",
-     "value": 312730475466539
+     "value": 312730690487100
     }
    ]
   },
@@ -2530,10 +2526,6 @@
    "source": "OpenRouter（CC BY 4.0）",
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
-    {
-     "date": "2025-12-22",
-     "value": 2744218422383
-    },
     {
      "date": "2025-12-29",
      "value": 2725162873778
@@ -2752,10 +2744,6 @@
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
     {
-     "date": "2025-12-22",
-     "value": 1284476430067
-    },
-    {
      "date": "2025-12-29",
      "value": 1329915349858
     },
@@ -2972,10 +2960,6 @@
    "source": "OpenRouter（CC BY 4.0）",
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
-    {
-     "date": "2025-12-22",
-     "value": 358255026618
-    },
     {
      "date": "2025-12-29",
      "value": 354835577666
@@ -3194,10 +3178,6 @@
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
     {
-     "date": "2025-12-22",
-     "value": 24553629831
-    },
-    {
      "date": "2025-12-29",
      "value": 33924031369
     },
@@ -3414,10 +3394,6 @@
    "source": "OpenRouter（CC BY 4.0）",
    "sourceUrl": "https://openrouter.ai/rankings",
    "points": [
-    {
-     "date": "2025-12-22",
-     "value": 734330708206
-    },
     {
      "date": "2025-12-29",
      "value": 615997188986
@@ -5242,6 +5218,10 @@
     {
      "date": "2026-12-21",
      "value": 2.15
+    },
+    {
+     "date": "2026-12-22",
+     "value": 2.15
     }
    ]
   },
@@ -6862,6 +6842,10 @@
     },
     {
      "date": "2026-12-21",
+     "value": 1
+    },
+    {
+     "date": "2026-12-22",
      "value": 1
     }
    ]
@@ -8496,6 +8480,10 @@
     {
      "date": "2026-12-21",
      "value": 0.8375
+    },
+    {
+     "date": "2026-12-22",
+     "value": 0.8375
     }
    ]
   },
@@ -10116,6 +10104,10 @@
     },
     {
      "date": "2026-12-21",
+     "value": 1.25
+    },
+    {
+     "date": "2026-12-22",
      "value": 1.25
     }
    ]
